@@ -1,0 +1,16 @@
+[
+  {"benchmark":"omniscience","version":"v1.1","criterion":"inputs","expected":"unavailable","before":false,"note":"官方全量为 3,000 题，公开版只有 300 题。","url":"https://huggingface.co/datasets/ArtificialAnalysis/AA-Omniscience-Public-v1.1"},
+  {"benchmark":"omniscience","version":"v1.1","criterion":"verify","expected":"unavailable","before":false,"note":"公开参考答案随 300 题提供，其余题及参考答案由发布方保留。","url":"https://artificialanalysis.ai/evaluations/omniscience"},
+  {"benchmark":"ifeval","version":"原版","criterion":"verify","expected":"confirmed","before":true,"note":"论文与代码公开了可验证约束、判分规则和参数。","url":"https://arxiv.org/html/2311.07911"},
+  {"benchmark":"ceval","version":"正式测试集","criterion":"verify","expected":"confirmed","before":true,"note":"固定快照逐科计数，52 科共 12,342 道正式测试题，均有 A 到 D 的参考选项。","url":"https://huggingface.co/datasets/ceval/ceval-exam/tree/617524a00b307ff6f9933702f724131fe12ca7ce"},
+  {"benchmark":"ruler","version":"论文配置","criterion":"inputs","expected":"confirmed","before":true,"note":"可用官方生成器按论文配置生成 13 种任务、六个长度档的样本。","url":"https://arxiv.org/html/2404.06654"},
+  {"benchmark":"longbench-v2","version":"v2","criterion":"inputs","expected":"confirmed","before":true,"note":"作者托管的 503 行均供论文评测，托管页的 train 是拆分名称。","url":"https://huggingface.co/datasets/zai-org/LongBench-v2"},
+  {"benchmark":"terminal-4","version":"4.0","criterion":"records","expected":"confirmed","before":true,"note":"Vals AI 的 4.0 页面有同版逐题轨迹和判定，覆盖范围为所公开的记录。","url":"https://www.vals.ai/benchmarks/terminal-bench-4/trajectories"},
+  {"benchmark":"terminal-4","version":"4.0","criterion":"repeated","expected":"confirmed","before":true,"note":"从 99 次公开运行核得 23 个模型有三轮且至少一道共同题。","url":"https://www.vals.ai/benchmarks/terminal-bench-4/trajectories"},
+  {"benchmark":"simpleqa-verified","version":"Epoch 运行口径","criterion":"independent","expected":"confirmed","before":true,"note":"Epoch 独立于题库作者，对分层抽样题做了质量审查。","url":"https://epoch.ai/benchmarks/simple-qa-verified/review"},
+  {"benchmark":"simpleqa-verified","version":"Epoch 运行口径","criterion":"records","expected":"pending","before":false,"note":"成绩表有日志链接，现有下载抽查遇到访问限制。可供逐题复核的记录待确认。","url":"https://epoch.ai/benchmarks/use-this-data"},
+  {"benchmark":"mbpp-plus","version":"v0.2.0","criterion":"records","expected":"pending","before":true,"note":"引用的历史代码包为 399 道题，榜单版本为 378 道。逐题映射及运行口径待核。","url":"https://github.com/evalplus/evalplus/releases/tag/v0.2.0"},
+  {"benchmark":"humaneval-plus","version":"v0.1.10","criterion":"records","expected":"pending","before":true,"note":"引用的是 EvalPlus v0.1.0 的历史作答。它与在榜题库 v0.1.10 的逐题提示和运行对应关系待核。","url":"https://github.com/evalplus/evalplus/releases/tag/v0.1.0"},
+  {"benchmark":"docvqa","version":"单页 · 官方测试","criterion":"verify","expected":"pending","before":false,"note":"官方有挑战平台和 ANLS 方法，正式测试全量参考答案的可获取性待核。","url":"https://www.docvqa.org/datasets/docvqa"},
+  {"benchmark":"infographicvqa","version":"官方测试","criterion":"verify","expected":"pending","before":false,"note":"作者论文公布评分和拆分。正式测试全量参考答案的可获取性待核。","url":"https://arxiv.org/html/2104.12756"}
+]

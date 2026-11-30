@@ -1,0 +1,653 @@
+{
+  "qa_aa": {
+    "url": "https://aihot.news/leaderboard/sources/artificial-analysis-omniscience",
+    "upstream": "待核实",
+    "sync": "11/22 14:05",
+    "rows": [
+      {
+        "rank": 1,
+        "model": "claude-fable-5-2",
+        "provider": "Anthropic",
+        "score": "66.8",
+        "config": "Max 推理 · 含来源回退"
+      },
+      {
+        "rank": 6,
+        "model": "gemini-4-neon",
+        "provider": "Google",
+        "score": "54.8",
+        "config": "xHigh 推理"
+      },
+      {
+        "rank": 8,
+        "model": "gemini-4-carbon",
+        "provider": "Google",
+        "score": "53.5",
+        "config": "High 推理"
+      },
+      {
+        "rank": 10,
+        "model": "gpt-6-2-astra",
+        "provider": "OpenAI",
+        "score": "50",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 13,
+        "model": "claude-opus-5-5",
+        "provider": "Anthropic",
+        "score": "48.1",
+        "config": "Max 推理 · 含来源回退"
+      },
+      {
+        "rank": 16,
+        "model": "claude-fable-5-1",
+        "provider": "Anthropic",
+        "score": "46.3",
+        "config": "Max 推理 · 含来源回退"
+      },
+      {
+        "rank": 16,
+        "model": "gemini-4-hydrogen",
+        "provider": "Google",
+        "score": "46.3",
+        "config": "xHigh 推理"
+      },
+      {
+        "rank": 18,
+        "model": "gemini-4-argon",
+        "provider": "Google",
+        "score": "46.1",
+        "config": "High 推理"
+      },
+      {
+        "rank": 25,
+        "model": "gpt-6-astra",
+        "provider": "OpenAI",
+        "score": "42.4",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 28,
+        "model": "gpt-6-1-sol",
+        "provider": "OpenAI",
+        "score": "42",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 33,
+        "model": "gpt-6-2-sol",
+        "provider": "OpenAI",
+        "score": "40.4",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 44,
+        "model": "claude-opus-5",
+        "provider": "Anthropic",
+        "score": "37.6",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 49,
+        "model": "grok-4-7",
+        "provider": "xAI",
+        "score": "31.2",
+        "config": "xHigh 推理"
+      },
+      {
+        "rank": 50,
+        "model": "muse-wonder-full",
+        "provider": "Meta",
+        "score": "30.6",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 51,
+        "model": "claude-sonnet-5-5",
+        "provider": "Anthropic",
+        "score": "30.5",
+        "config": "Max 推理 · 含来源回退"
+      },
+      {
+        "rank": 53,
+        "model": "kimi-k3-1-pro",
+        "provider": "Moonshot AI",
+        "score": "29.9",
+        "config": "来源默认配置"
+      },
+      {
+        "rank": 54,
+        "model": "gpt-6-1-terra",
+        "provider": "OpenAI",
+        "score": "29.6",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 57,
+        "model": "qwen4-max",
+        "provider": "Alibaba",
+        "score": "27.7",
+        "config": "来源默认配置"
+      },
+      {
+        "rank": 60,
+        "model": "muse-spark-open",
+        "provider": "Meta",
+        "score": "25.8",
+        "config": "xHigh 推理"
+      },
+      {
+        "rank": 61,
+        "model": "muse-wonder",
+        "provider": "Meta",
+        "score": "25.1",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 62,
+        "model": "grok-4-6-xhigh",
+        "provider": "xAI",
+        "score": "24.9",
+        "config": "xHigh 推理"
+      },
+      {
+        "rank": 67,
+        "model": "gemini-3-8-flash",
+        "provider": "Google",
+        "score": "23.3",
+        "config": "High 推理"
+      },
+      {
+        "rank": 69,
+        "model": "muse-spark-1-3",
+        "provider": "Meta",
+        "score": "22.4",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 70,
+        "model": "gpt-6-sol",
+        "provider": "OpenAI",
+        "score": "21.4",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 75,
+        "model": "step-5",
+        "provider": "StepFun",
+        "score": "16.4",
+        "config": "来源默认配置"
+      },
+      {
+        "rank": 76,
+        "model": "inkling-2-small",
+        "provider": "Thinking Machines Lab",
+        "score": "16.1",
+        "config": "来源默认配置"
+      },
+      {
+        "rank": 78,
+        "model": "claude-haiku-5-5",
+        "provider": "Anthropic",
+        "score": "12.3",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 79,
+        "model": "qwen3-8-max",
+        "provider": "Alibaba",
+        "score": "10.5",
+        "config": "来源默认配置"
+      },
+      {
+        "rank": 81,
+        "model": "qwen3-8-2-4t-a95b",
+        "provider": "Alibaba",
+        "score": "7.8",
+        "config": "来源默认配置"
+      },
+      {
+        "rank": 83,
+        "model": "muse-ember",
+        "provider": "Meta",
+        "score": "7.4",
+        "config": "Max 推理"
+      }
+    ]
+  },
+  "terminal_aa": {
+    "url": "https://aihot.news/leaderboard/sources/artificial-analysis-terminal-bench",
+    "upstream": "待核实",
+    "sync": "11/22 14:05",
+    "rows": [
+      {
+        "rank": 1,
+        "model": "kimi-k3-1-pro",
+        "provider": "Moonshot AI",
+        "score": "67.2%",
+        "config": "来源默认配置"
+      },
+      {
+        "rank": 2,
+        "model": "gemini-4-carbon",
+        "provider": "Google",
+        "score": "65.2%",
+        "config": "High 推理"
+      },
+      {
+        "rank": 3,
+        "model": "gpt-6-2-astra",
+        "provider": "OpenAI",
+        "score": "64.1%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 5,
+        "model": "gemini-4-neon",
+        "provider": "Google",
+        "score": "63.6%",
+        "config": "xHigh 推理"
+      },
+      {
+        "rank": 5,
+        "model": "claude-sonnet-5-5",
+        "provider": "Anthropic",
+        "score": "63.6%",
+        "config": "Max 推理 · 含来源回退"
+      },
+      {
+        "rank": 11,
+        "model": "gpt-6-2-sol",
+        "provider": "OpenAI",
+        "score": "60.1%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 13,
+        "model": "claude-fable-5-2",
+        "provider": "Anthropic",
+        "score": "59.6%",
+        "config": "Max 推理 · 含来源回退"
+      },
+      {
+        "rank": 13,
+        "model": "claude-opus-5-5",
+        "provider": "Anthropic",
+        "score": "59.6%",
+        "config": "Max 推理 · 含来源回退"
+      },
+      {
+        "rank": 18,
+        "model": "gpt-6-astra",
+        "provider": "OpenAI",
+        "score": "59.1%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 21,
+        "model": "muse-wonder-full",
+        "provider": "Meta",
+        "score": "57.1%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 21,
+        "model": "gemini-4-argon",
+        "provider": "Google",
+        "score": "57.1%",
+        "config": "High 推理"
+      },
+      {
+        "rank": 25,
+        "model": "gpt-6-1-sol",
+        "provider": "OpenAI",
+        "score": "56.1%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 28,
+        "model": "gpt-6-1-terra",
+        "provider": "OpenAI",
+        "score": "55.6%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 37,
+        "model": "gemini-4-hydrogen",
+        "provider": "Google",
+        "score": "53.5%",
+        "config": "xHigh 推理"
+      },
+      {
+        "rank": 39,
+        "model": "claude-fable-5-1",
+        "provider": "Anthropic",
+        "score": "52.0%",
+        "config": "Max 推理 · 含来源回退"
+      },
+      {
+        "rank": 39,
+        "model": "muse-wonder",
+        "provider": "Meta",
+        "score": "52.0%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 45,
+        "model": "claude-opus-5",
+        "provider": "Anthropic",
+        "score": "49.0%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 46,
+        "model": "qwen4-max",
+        "provider": "Alibaba",
+        "score": "48.5%",
+        "config": "来源默认配置"
+      },
+      {
+        "rank": 52,
+        "model": "gpt-6-sol",
+        "provider": "OpenAI",
+        "score": "43.9%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 54,
+        "model": "claude-fable-5",
+        "provider": "Anthropic",
+        "score": "42.4%",
+        "config": "Max 推理 · 含来源回退"
+      },
+      {
+        "rank": 55,
+        "model": "glm-5-3",
+        "provider": "Z.ai",
+        "score": "41.9%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 58,
+        "model": "muse-ember",
+        "provider": "Meta",
+        "score": "40.9%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 60,
+        "model": "gpt-5-6-sol",
+        "provider": "OpenAI",
+        "score": "39.9%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 61,
+        "model": "qwen3-8-max",
+        "provider": "Alibaba",
+        "score": "38.9%",
+        "config": "来源默认配置"
+      },
+      {
+        "rank": 64,
+        "model": "tencent-hy4",
+        "provider": "Tencent",
+        "score": "37.4%",
+        "config": "来源默认配置"
+      },
+      {
+        "rank": 65,
+        "model": "gpt-5-6-terra",
+        "provider": "OpenAI",
+        "score": "35.4%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 67,
+        "model": "mimo-v2-6-pro",
+        "provider": "Xiaomi",
+        "score": "34.8%",
+        "config": "来源默认配置"
+      },
+      {
+        "rank": 70,
+        "model": "deepseek-v4-1-flash-1017",
+        "provider": "DeepSeek",
+        "score": "33.8%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 71,
+        "model": "ling-3-1-flash-1001",
+        "provider": "InclusionAI",
+        "score": "33.3%",
+        "config": "来源默认配置"
+      },
+      {
+        "rank": 71,
+        "model": "muse-spark-1-3",
+        "provider": "Meta",
+        "score": "33.3%",
+        "config": "Max 推理"
+      }
+    ]
+  },
+  "terminal_vals": {
+    "url": "https://aihot.news/leaderboard/sources/vals-terminal-bench-4",
+    "upstream": "11/19 08:00",
+    "sync": "11/22 14:05",
+    "rows": [
+      {
+        "rank": 1,
+        "model": "anthropic/claude-fable-5-2",
+        "provider": "Anthropic",
+        "score": "65.2%",
+        "config": "High 推理"
+      },
+      {
+        "rank": 1,
+        "model": "anthropic/claude-opus-5-5",
+        "provider": "Anthropic",
+        "score": "65.2%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 3,
+        "model": "anthropic/claude-sonnet-5-5",
+        "provider": "Anthropic",
+        "score": "64.1%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 4,
+        "model": "kimi/kimi-k3.1-pro",
+        "provider": "Moonshot AI",
+        "score": "63.6%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 5,
+        "model": "google/gemini-4-carbon",
+        "provider": "Google",
+        "score": "63.1%",
+        "config": "High 推理"
+      },
+      {
+        "rank": 5,
+        "model": "openai/gpt-6.2-astra",
+        "provider": "OpenAI",
+        "score": "63.1%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 7,
+        "model": "google/cobalt-c-high-1p00",
+        "provider": "Google",
+        "score": "61.6%",
+        "config": "xHigh 推理"
+      },
+      {
+        "rank": 8,
+        "model": "openai/gpt-6.2-sol",
+        "provider": "OpenAI",
+        "score": "60.6%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 9,
+        "model": "openai/gpt-6-astra",
+        "provider": "OpenAI",
+        "score": "59.6%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 10,
+        "model": "anthropic/claude-fable-5-1",
+        "provider": "Anthropic",
+        "score": "58.1%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 10,
+        "model": "meta/muse-wonder-full",
+        "provider": "Meta",
+        "score": "58.1%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 12,
+        "model": "google/gemini-4-argon",
+        "provider": "Google",
+        "score": "57.6%",
+        "config": "High 推理"
+      },
+      {
+        "rank": 13,
+        "model": "openai/gpt-6.1-sol",
+        "provider": "OpenAI",
+        "score": "55.1%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 14,
+        "model": "google/gemini-4-hydrogen",
+        "provider": "Google",
+        "score": "54.0%",
+        "config": "xHigh 推理"
+      },
+      {
+        "rank": 15,
+        "model": "anthropic/claude-opus-5",
+        "provider": "Anthropic",
+        "score": "53.5%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 16,
+        "model": "meta/muse-wonder",
+        "provider": "Meta",
+        "score": "49.5%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 16,
+        "model": "openai/gpt-6.1-terra",
+        "provider": "OpenAI",
+        "score": "49.5%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 18,
+        "model": "alibaba/qwen4-max",
+        "provider": "Alibaba",
+        "score": "48.5%",
+        "config": "xHigh 推理"
+      },
+      {
+        "rank": 19,
+        "model": "openai/gpt-6-sol",
+        "provider": "OpenAI",
+        "score": "44.4%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 20,
+        "model": "anthropic/claude-fable-5",
+        "provider": "Anthropic",
+        "score": "41.4%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 21,
+        "model": "meta/muse-ember",
+        "provider": "Meta",
+        "score": "39.4%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 21,
+        "model": "tencent/hy4",
+        "provider": "Tencent",
+        "score": "39.4%",
+        "config": "来源默认配置"
+      },
+      {
+        "rank": 23,
+        "model": "zai/glm-5.3",
+        "provider": "Z.ai",
+        "score": "38.9%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 23,
+        "model": "alibaba/qwen3.8-max-internal",
+        "provider": "Alibaba",
+        "score": "38.9%",
+        "config": "来源默认配置"
+      },
+      {
+        "rank": 25,
+        "model": "openai/gpt-5.6-sol",
+        "provider": "OpenAI",
+        "score": "37.9%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 26,
+        "model": "zai/glm-5.3-flash",
+        "provider": "Z.ai",
+        "score": "37.4%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 27,
+        "model": "anthropic/claude-haiku-5-5",
+        "provider": "Anthropic",
+        "score": "36.4%",
+        "config": "Max 推理"
+      },
+      {
+        "rank": 28,
+        "model": "alibaba/qwen3.8-max",
+        "provider": "Alibaba",
+        "score": "34.3%",
+        "config": "来源默认配置"
+      },
+      {
+        "rank": 29,
+        "model": "stepfun/step-5-preview",
+        "provider": "StepFun",
+        "score": "31.8%",
+        "config": "来源默认配置"
+      },
+      {
+        "rank": 29,
+        "model": "deepseek/deepseek-v4.1-flash-1017",
+        "provider": "DeepSeek",
+        "score": "31.8%",
+        "config": "Max 推理"
+      }
+    ]
+  }
+}

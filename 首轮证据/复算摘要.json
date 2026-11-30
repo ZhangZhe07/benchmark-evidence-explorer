@@ -1,0 +1,198 @@
+{
+  "cases": {
+    "QA_correct_vs_net_counts": {
+      "models": 26,
+      "pairs": 325,
+      "outcomes": {
+        "same": 267,
+        "reverse": 58
+      }
+    },
+    "QA_public_vs_private_net_counts": {
+      "models": 26,
+      "pairs": 325,
+      "outcomes": {
+        "same": 308,
+        "reverse": 16,
+        "tie": 1
+      }
+    },
+    "QA_Epoch_pct_vs_AA_net_points": {
+      "models": 13,
+      "pairs": 78,
+      "outcomes": {
+        "same": 68,
+        "reverse": 10
+      }
+    },
+    "TB_all_visible_pct": {
+      "models": 25,
+      "pairs": 300,
+      "outcomes": {
+        "same": 269,
+        "reverse": 24,
+        "tie": 7
+      }
+    },
+    "TB_matching_effort_no_flag_pct": {
+      "models": 16,
+      "pairs": 120,
+      "outcomes": {
+        "same": 113,
+        "reverse": 4,
+        "tie": 3
+      }
+    }
+  },
+  "qa": {
+    "weight_grid": {
+      "0.0": {
+        "same": 325
+      },
+      "0.25": {
+        "same": 308,
+        "reverse": 17
+      },
+      "0.5": {
+        "same": 298,
+        "reverse": 27
+      },
+      "0.75": {
+        "same": 280,
+        "reverse": 45
+      },
+      "1.0": {
+        "same": 267,
+        "reverse": 58
+      }
+    },
+    "upstream_rows": 26,
+    "epoch_rows": 106,
+    "epoch_direct_log_links": 91,
+    "unmatched": [
+      "gpt-6-2-sol",
+      "hy4",
+      "inkling-2-small",
+      "kimi-k3-1-pro",
+      "ling-3-1-flash",
+      "mimo-v2-6-pro",
+      "mistral-large-4",
+      "muse-ember",
+      "muse-wonder-full",
+      "nemotron-3-5-super-vl",
+      "qwen3-8-27b",
+      "qwen4-max",
+      "reflection-beam"
+    ],
+    "public_topics": {
+      "Science Engineering and Mathematics": 60,
+      "Software Engineering": 60,
+      "Finance": 45,
+      "Health": 45,
+      "Humanities and Social Sciences": 45,
+      "Law": 45
+    },
+    "pair": {
+      "gpt-6-2-astra": {
+        "correct": 2057,
+        "wrong": 557,
+        "net_points": 50.0
+      },
+      "gemini-4-carbon": {
+        "correct": 1748,
+        "wrong": 143,
+        "net_points": 53.5
+      }
+    },
+    "weight_threshold": "103/138"
+  },
+  "audit": {
+    "sample": 50,
+    "flagged": 5,
+    "ids": [
+      2928,
+      4159,
+      659,
+      765,
+      1149
+    ]
+  },
+  "terminal": {
+    "trials": {
+      "paired": {
+        "contrast": "Run 2 minus Run 3, common tasks only",
+        "pp": 3.9215686274509802,
+        "ci95_pp": [
+          -5.882352941176471,
+          15.68627450980392
+        ],
+        "replicates": 10000,
+        "seed": 20261122
+      },
+      "models": 53,
+      "runs": 99,
+      "target": "anthropic/claude-sonnet-5-5",
+      "gemini_carbon_runs": 0,
+      "per_run": {
+        "Run 1": {
+          "records": 66,
+          "known": 66,
+          "passed": 41,
+          "common_passed": 33
+        },
+        "Run 2": {
+          "records": 55,
+          "known": 55,
+          "passed": 35,
+          "common_passed": 34
+        },
+        "Run 3": {
+          "records": 53,
+          "known": 53,
+          "passed": 34,
+          "common_passed": 32
+        }
+      },
+      "common_tasks": 51,
+      "passes_in_three": {
+        "0": 13,
+        "1": 3,
+        "2": 9,
+        "3": 26
+      },
+      "inconsistent": 12
+    },
+    "visible_per_source": {
+      "terminal_aa": 30,
+      "terminal_vals": 30
+    },
+    "unmatched": {
+      "only_aa": [
+        "gemini-4-neon",
+        "ling-3-1-flash-1001",
+        "muse-spark-1-3",
+        "gpt-5-6-terra",
+        "mimo-v2-6-pro"
+      ],
+      "only_vals": [
+        "qwen3-8-max-internal",
+        "claude-haiku-5-5",
+        "cobalt-c-high-1p00",
+        "step-5-preview",
+        "glm-5-3-flash"
+      ]
+    },
+    "primary_example": {
+      "gemini-4-carbon": {
+        "aa_pct": 65.1515151515151,
+        "vals_pct": 63.131,
+        "vals_se_pp": 2.201
+      },
+      "claude-sonnet-5-5": {
+        "aa_pct": 63.636363636363605,
+        "vals_pct": 64.141,
+        "vals_se_pp": 1.01
+      }
+    }
+  }
+}

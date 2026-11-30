@@ -1,0 +1,2679 @@
+{
+  "id": "5e7952eac2072c4c71f3f7d0cb79b8f11a7253e9e6fda833a92624165cb051be",
+  "schemaVersion": 1,
+  "protocolVersion": "0.2.0",
+  "catalogChecked": "2026-11-22",
+  "evidenceDate": "2026-11-22",
+  "grading": {
+    "type": "directed-regression",
+    "before": 12,
+    "after": 14,
+    "sampleCount": 14,
+    "samples": [
+      {
+        "benchmark": "omniscience",
+        "version": "v1.1",
+        "criterion": "inputs",
+        "expected": "unavailable",
+        "before": false,
+        "note": "官方全量为 3,000 题，公开版只有 300 题。",
+        "url": "https://huggingface.co/datasets/ArtificialAnalysis/AA-Omniscience-Public-v1.1",
+        "name": "AA-Omniscience v1.1",
+        "label": "可获取或生成全量评测输入",
+        "after": "unavailable",
+        "hadError": false
+      },
+      {
+        "benchmark": "omniscience",
+        "version": "v1.1",
+        "criterion": "verify",
+        "expected": "unavailable",
+        "before": false,
+        "note": "公开参考答案随 300 题提供，其余题及参考答案由发布方保留。",
+        "url": "https://artificialanalysis.ai/evaluations/omniscience",
+        "name": "AA-Omniscience v1.1",
+        "label": "可获取全量测试判分所需的答案、规则或验证器",
+        "after": "unavailable",
+        "hadError": false
+      },
+      {
+        "benchmark": "ifeval",
+        "version": "原版",
+        "criterion": "verify",
+        "expected": "confirmed",
+        "before": true,
+        "note": "论文与代码公开了可验证约束、判分规则和参数。",
+        "url": "https://arxiv.org/html/2311.07911",
+        "name": "IFEval 原版",
+        "label": "可获取全量测试判分所需的答案、规则或验证器",
+        "after": "confirmed",
+        "hadError": false
+      },
+      {
+        "benchmark": "ceval",
+        "version": "正式测试集",
+        "criterion": "verify",
+        "expected": "confirmed",
+        "before": true,
+        "note": "固定快照逐科计数，52 科共 12,342 道正式测试题，均有 A 到 D 的参考选项。",
+        "url": "https://huggingface.co/datasets/ceval/ceval-exam/tree/617524a00b307ff6f9933702f724131fe12ca7ce",
+        "name": "C-Eval 正式测试集",
+        "label": "可获取全量测试判分所需的答案、规则或验证器",
+        "after": "confirmed",
+        "hadError": false
+      },
+      {
+        "benchmark": "ruler",
+        "version": "论文配置",
+        "criterion": "inputs",
+        "expected": "confirmed",
+        "before": true,
+        "note": "可用官方生成器按论文配置生成 13 种任务、六个长度档的样本。",
+        "url": "https://arxiv.org/html/2404.06654",
+        "name": "RULER 论文配置",
+        "label": "可获取或生成全量评测输入",
+        "after": "confirmed",
+        "hadError": false
+      },
+      {
+        "benchmark": "longbench-v2",
+        "version": "v2",
+        "criterion": "inputs",
+        "expected": "confirmed",
+        "before": true,
+        "note": "作者托管的 503 行均供论文评测，托管页的 train 是拆分名称。",
+        "url": "https://huggingface.co/datasets/zai-org/LongBench-v2",
+        "name": "LongBench v2",
+        "label": "可获取或生成全量评测输入",
+        "after": "confirmed",
+        "hadError": false
+      },
+      {
+        "benchmark": "terminal-4",
+        "version": "4.0",
+        "criterion": "records",
+        "expected": "confirmed",
+        "before": true,
+        "note": "Vals AI 的 4.0 页面有同版逐题轨迹和判定，覆盖范围为所公开的记录。",
+        "url": "https://www.vals.ai/benchmarks/terminal-bench-4/trajectories",
+        "name": "Terminal-Bench 4.0",
+        "label": "可获取且能对齐当前题集版本的逐题作答或判定",
+        "after": "confirmed",
+        "hadError": false
+      },
+      {
+        "benchmark": "terminal-4",
+        "version": "4.0",
+        "criterion": "repeated",
+        "expected": "confirmed",
+        "before": true,
+        "note": "从 99 次公开运行核得 23 个模型有三轮且至少一道共同题。",
+        "url": "https://www.vals.ai/benchmarks/terminal-bench-4/trajectories",
+        "name": "Terminal-Bench 4.0",
+        "label": "有同型号复跑或分数不确定性的实测",
+        "after": "confirmed",
+        "hadError": false
+      },
+      {
+        "benchmark": "simpleqa-verified",
+        "version": "Epoch 运行口径",
+        "criterion": "independent",
+        "expected": "confirmed",
+        "before": true,
+        "note": "Epoch 独立于题库作者，对分层抽样题做了质量审查。",
+        "url": "https://epoch.ai/benchmarks/simple-qa-verified/review",
+        "name": "SimpleQA Verified Epoch 运行口径",
+        "label": "有独立机构审查题目或评分质量",
+        "after": "confirmed",
+        "hadError": false
+      },
+      {
+        "benchmark": "simpleqa-verified",
+        "version": "Epoch 运行口径",
+        "criterion": "records",
+        "expected": "pending",
+        "before": false,
+        "note": "成绩表有日志链接，现有下载抽查遇到访问限制。可供逐题复核的记录待确认。",
+        "url": "https://epoch.ai/benchmarks/use-this-data",
+        "name": "SimpleQA Verified Epoch 运行口径",
+        "label": "可获取且能对齐当前题集版本的逐题作答或判定",
+        "after": "pending",
+        "hadError": false
+      },
+      {
+        "benchmark": "mbpp-plus",
+        "version": "v0.2.0",
+        "criterion": "records",
+        "expected": "pending",
+        "before": true,
+        "note": "引用的历史代码包为 399 道题，榜单版本为 378 道。逐题映射及运行口径待核。",
+        "url": "https://github.com/evalplus/evalplus/releases/tag/v0.2.0",
+        "name": "MBPP+ v0.2.0",
+        "label": "可获取且能对齐当前题集版本的逐题作答或判定",
+        "after": "pending",
+        "hadError": true
+      },
+      {
+        "benchmark": "humaneval-plus",
+        "version": "v0.1.10",
+        "criterion": "records",
+        "expected": "pending",
+        "before": true,
+        "note": "引用的是 EvalPlus v0.1.0 的历史作答。它与在榜题库 v0.1.10 的逐题提示和运行对应关系待核。",
+        "url": "https://github.com/evalplus/evalplus/releases/tag/v0.1.0",
+        "name": "HumanEval+ v0.1.10",
+        "label": "可获取且能对齐当前题集版本的逐题作答或判定",
+        "after": "pending",
+        "hadError": true
+      },
+      {
+        "benchmark": "docvqa",
+        "version": "单页 · 官方测试",
+        "criterion": "verify",
+        "expected": "pending",
+        "before": false,
+        "note": "官方有挑战平台和 ANLS 方法，正式测试全量参考答案的可获取性待核。",
+        "url": "https://www.docvqa.org/datasets/docvqa",
+        "name": "DocVQA 单页 · 官方测试",
+        "label": "可获取全量测试判分所需的答案、规则或验证器",
+        "after": "pending",
+        "hadError": false
+      },
+      {
+        "benchmark": "infographicvqa",
+        "version": "官方测试",
+        "criterion": "verify",
+        "expected": "pending",
+        "before": false,
+        "note": "作者论文公布评分和拆分。正式测试全量参考答案的可获取性待核。",
+        "url": "https://arxiv.org/html/2104.12756",
+        "name": "InfographicVQA 官方测试",
+        "label": "可获取全量测试判分所需的答案、规则或验证器",
+        "after": "pending",
+        "hadError": false
+      }
+    ]
+  },
+  "selectionValidation": {
+    "status": "pending",
+    "label": "待独立验证"
+  },
+  "weights": {
+    "task": 20,
+    "scoring": 20,
+    "repro": 20,
+    "stability": 20,
+    "validation": 20
+  },
+  "rules": [
+    {
+      "id": "task",
+      "name": "任务设计",
+      "checks": [
+        [
+          "defined",
+          "明确任务输入、交付和判定"
+        ],
+        [
+          "split",
+          "可定位实际计分的数据范围"
+        ],
+        [
+          "breakdown",
+          "可按题型、领域或难度查看覆盖"
+        ]
+      ]
+    },
+    {
+      "id": "scoring",
+      "name": "判分可核验",
+      "checks": [
+        [
+          "metric",
+          "公开计分与汇总规则"
+        ],
+        [
+          "verify",
+          "可获取全量测试判分所需的答案、规则或验证器"
+        ],
+        [
+          "audit",
+          "公布答案或验证器的抽查、修正或一致性实测"
+        ]
+      ]
+    },
+    {
+      "id": "repro",
+      "name": "可复现性",
+      "checks": [
+        [
+          "inputs",
+          "可获取或生成全量评测输入"
+        ],
+        [
+          "setup",
+          "公开可用的运行配置或复现代码"
+        ],
+        [
+          "records",
+          "可获取且能对齐当前题集版本的逐题作答或判定"
+        ]
+      ]
+    },
+    {
+      "id": "stability",
+      "name": "稳定性证据",
+      "checks": [
+        [
+          "sensitivity",
+          "有计分、题目内容或运行条件变化的对照实测"
+        ],
+        [
+          "repeated",
+          "有同型号复跑或分数不确定性的实测"
+        ],
+        [
+          "replicated",
+          "有不同机构运行同版评测的可核对结果"
+        ]
+      ]
+    },
+    {
+      "id": "validation",
+      "name": "独立验证",
+      "checks": [
+        [
+          "independent",
+          "有独立机构审查题目或评分质量"
+        ],
+        [
+          "transfer",
+          "有独立题库上验证该评测选型判断的实测"
+        ],
+        [
+          "practice",
+          "有预先留出的实际场景验证选型效果"
+        ]
+      ]
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "factual",
+      "name": "事实问答",
+      "subskills": [
+        [
+          "事实命中",
+          "各领域的正确率和错题分布。"
+        ],
+        [
+          "控制错答",
+          "已作答的题里，有多少答错？"
+        ],
+        [
+          "拒答",
+          "统计拒答率，并按不同错答代价复算。"
+        ]
+      ]
+    },
+    {
+      "id": "coding",
+      "name": "函数编程",
+      "subskills": [
+        [
+          "函数契约",
+          "用原始测试检查基本功能。"
+        ],
+        [
+          "边界输入",
+          "固定代码，换扩展测试，统计从通过变为失败的题。"
+        ],
+        [
+          "新题迁移",
+          "用独立题库复核模型排序。"
+        ]
+      ]
+    },
+    {
+      "id": "terminal",
+      "name": "终端任务",
+      "subskills": [
+        [
+          "任务理解",
+          "核对输入文件和交付路径。"
+        ],
+        [
+          "多步执行",
+          "记录预算内完成、失败和恢复的情况。"
+        ],
+        [
+          "交付验证",
+          "逐项检查交付物，统计同一题复跑的通过率。"
+        ]
+      ]
+    },
+    {
+      "id": "instructions",
+      "name": "指令遵循",
+      "subskills": [
+        [
+          "单条约束",
+          "按规则核对长度、格式或关键词。"
+        ],
+        [
+          "多条协同",
+          "逐条增加要求，记录已有要求是否仍满足。"
+        ],
+        [
+          "语义要求",
+          "裁判和独立复核者分别判断风格与受众是否合适。"
+        ]
+      ]
+    },
+    {
+      "id": "chinese",
+      "name": "中文学科知识",
+      "subskills": [
+        [
+          "科目覆盖",
+          "按学科和层级统计题量。"
+        ],
+        [
+          "中文语境",
+          "单列涉及本土文化和语境的题。"
+        ],
+        [
+          "答案提取",
+          "固定作答，比较字母匹配和规则提取的判定。"
+        ]
+      ]
+    },
+    {
+      "id": "math",
+      "name": "数学应用题",
+      "subskills": [
+        [
+          "读题",
+          "同一情境改问另一个量，检查解法是否随之改变。"
+        ],
+        [
+          "多步计算",
+          "按步骤数和运算类型统计出错率。"
+        ],
+        [
+          "数值表达",
+          "用等价数字写法复核判分一致性。"
+        ]
+      ]
+    },
+    {
+      "id": "context",
+      "name": "长文本理解",
+      "subskills": [
+        [
+          "信息检索",
+          "固定篇幅，检查能否从干扰文本中定位事实。"
+        ],
+        [
+          "跨段组合",
+          "分别统计单段题和跨段题的正确率。"
+        ],
+        [
+          "长度影响",
+          "固定任务类型，按输入长度分档统计正确率。"
+        ]
+      ]
+    },
+    {
+      "id": "vision",
+      "name": "文档视觉理解",
+      "subskills": [
+        [
+          "文字定位",
+          "核对扫描件中的字段和值。"
+        ],
+        [
+          "布局与图形",
+          "单列需要同时读图和读文字的题。"
+        ],
+        [
+          "汇总与判分",
+          "检查跨区域汇总，并用等价答案复核判分。"
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "qa-penalty",
+      "label": "错答扣分",
+      "title": "AA-Omniscience · 受控复算",
+      "design": "controlled",
+      "targets": [
+        {
+          "id": "omniscience",
+          "version": "v1.1"
+        }
+      ],
+      "fixed": "同一题库、26 个模型配置及作答判定。",
+      "comparison": "错答从不扣分改为每题扣 1 分。",
+      "outcomes": [
+        {
+          "label": "模型对换位",
+          "count": 58,
+          "total": 325,
+          "unit": "对"
+        }
+      ],
+      "limit": "仅估计该批固定作答在两种扣分规则下的排序变化。",
+      "source": "https://artificialanalysis.ai/evaluations/omniscience"
+    },
+    {
+      "id": "terminal-institutions",
+      "label": "机构对照",
+      "title": "Terminal-Bench · 机构对照",
+      "design": "observational",
+      "targets": [
+        {
+          "id": "terminal-4",
+          "version": "4.0"
+        }
+      ],
+      "fixed": "同版 Terminal-Bench 4.0，匹配模型。子组另对齐推理设置并剔除有回退标记的记录。",
+      "comparison": "Artificial Analysis 与 Vals AI 公开成绩。",
+      "outcomes": [
+        {
+          "label": "全组换位",
+          "count": 24,
+          "total": 300,
+          "unit": "对"
+        },
+        {
+          "label": "子组换位",
+          "count": 4,
+          "total": 120,
+          "unit": "对"
+        }
+      ],
+      "limit": "子组成员也有变化，逐题条件和预算待核，换位原因待查。",
+      "source": "https://www.vals.ai/benchmarks/terminal-bench-4"
+    },
+    {
+      "id": "simpleqa-review",
+      "label": "答案审查",
+      "title": "SimpleQA Verified · 题目审查",
+      "design": "independent-review",
+      "targets": [
+        {
+          "id": "simpleqa-verified",
+          "version": "Epoch 运行口径"
+        }
+      ],
+      "fixed": "Epoch 按主题分层抽查该版题目。",
+      "comparison": "核查参考答案与评分要求。",
+      "outcomes": [
+        {
+          "label": "发现影响判分的问题",
+          "count": 5,
+          "total": 50,
+          "unit": "道"
+        }
+      ],
+      "limit": "测 Grader 误判率需对同一批模型作答独立复判。",
+      "source": "https://epoch.ai/benchmarks/simple-qa-verified/review"
+    },
+    {
+      "id": "terminal-repeats",
+      "label": "同题复跑",
+      "title": "Terminal-Bench · 运行稳定性",
+      "design": "observational",
+      "targets": [
+        {
+          "id": "terminal-4",
+          "version": "4.0"
+        }
+      ],
+      "fixed": "匹配同一模型在三轮中的共同题目。",
+      "comparison": "检查同一题在三轮的判定是否一致。",
+      "outcomes": [
+        {
+          "label": "有共同题可复算的型号",
+          "count": 23,
+          "total": 53,
+          "unit": "个"
+        }
+      ],
+      "limit": "分母仅涵盖已收录的公开型号。缺跑或缺判定的题记为缺失。",
+      "source": "https://www.vals.ai/benchmarks/terminal-bench-4/trajectories"
+    },
+    {
+      "id": "evalplus-weights",
+      "label": "历史校准",
+      "title": "EvalPlus · 历史权重校准",
+      "design": "retrospective",
+      "targets": [],
+      "fixed": "按模型发布方留出，使用同一批可比模型对。",
+      "comparison": "等权与拟合权重均以 MBPP+ 为参照。",
+      "outcomes": [
+        {
+          "label": "等权命中",
+          "count": 69,
+          "total": 78,
+          "unit": "对"
+        },
+        {
+          "label": "拟合命中",
+          "count": 69,
+          "total": 78,
+          "unit": "对"
+        }
+      ],
+      "limit": "历史题库上的复算。榜单权重的实际选型效果待独立新任务验证。",
+      "source": "https://github.com/evalplus/evalplus.github.io/blob/4ebfa0d4b62edb942232c723b9d1641fe1d24780/results.json"
+    }
+  ],
+  "rankings": [
+    {
+      "id": "terminal-4",
+      "version": "4.0",
+      "name": "Terminal-Bench",
+      "capability": "terminal",
+      "rank": 1,
+      "score": 73.33333333333333,
+      "numerator": 220,
+      "divisor": 3,
+      "sources": [
+        {
+          "label": "Terminal-Bench 4.0 发布说明",
+          "url": "https://www.tbench.ai/news/terminal-bench-4-0"
+        },
+        {
+          "label": "Artificial Analysis 运行口径",
+          "url": "https://artificialanalysis.ai/evaluations/terminalbench-4-0"
+        },
+        {
+          "label": "Vals AI 运行口径",
+          "url": "https://www.vals.ai/benchmarks/terminal-bench-4"
+        }
+      ],
+      "factors": [
+        {
+          "id": "task",
+          "confirmed": 2,
+          "checks": [
+            {
+              "id": "defined",
+              "status": "confirmed",
+              "note": "任务说明列出了输入、预期交付和判断条件。"
+            },
+            {
+              "id": "split",
+              "status": "confirmed",
+              "note": "66 项任务。该版本重新校准了资源，修订验证器并移除部分饱和任务。"
+            },
+            {
+              "id": "breakdown",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "scoring",
+          "confirmed": 3,
+          "checks": [
+            {
+              "id": "metric",
+              "status": "confirmed",
+              "note": "单次运行须通过该题全部测试。Artificial Analysis 与 Vals AI 均对各题重复三次并汇总通过率。"
+            },
+            {
+              "id": "verify",
+              "status": "confirmed",
+              "note": "任务版本发布包提供各题验证器。",
+              "source": "https://www.tbench.ai/news/terminal-bench-4-0"
+            },
+            {
+              "id": "audit",
+              "status": "confirmed",
+              "note": "发布方记录修订 19 项任务的说明、环境或验证器。",
+              "source": "https://www.tbench.ai/news/terminal-bench-4-0"
+            }
+          ]
+        },
+        {
+          "id": "repro",
+          "confirmed": 3,
+          "checks": [
+            {
+              "id": "inputs",
+              "status": "confirmed",
+              "note": "Harbor 可获取固定 4.0 任务包。",
+              "source": "https://www.tbench.ai/news/terminal-bench-4-0"
+            },
+            {
+              "id": "setup",
+              "status": "confirmed",
+              "note": "两家机构披露 mini-swe-agent 及运行方法。",
+              "source": "https://artificialanalysis.ai/evaluations/terminalbench-4-0"
+            },
+            {
+              "id": "records",
+              "status": "confirmed",
+              "note": "Vals AI 公开部分逐题模型轨迹和判定。",
+              "source": "https://www.vals.ai/benchmarks/terminal-bench-4/trajectories"
+            }
+          ]
+        },
+        {
+          "id": "stability",
+          "confirmed": 3,
+          "checks": [
+            {
+              "id": "sensitivity",
+              "status": "confirmed",
+              "note": "发布方对资源配置变化做了任务级对照。",
+              "source": "https://www.tbench.ai/news/terminal-bench-4-0"
+            },
+            {
+              "id": "repeated",
+              "status": "confirmed",
+              "note": "复算公开记录中的同题重复运行，只统计每轮都有判定的题目。",
+              "experiment": "terminal-repeats",
+              "source": "https://www.vals.ai/benchmarks/terminal-bench-4/trajectories"
+            },
+            {
+              "id": "replicated",
+              "status": "confirmed",
+              "note": "AA 与 Vals 分别发布 4.0 成绩，可匹配同型号进行对照。",
+              "experiment": "terminal-institutions",
+              "source": "https://www.vals.ai/benchmarks/terminal-bench-4"
+            }
+          ]
+        },
+        {
+          "id": "validation",
+          "confirmed": 0,
+          "checks": [
+            {
+              "id": "independent",
+              "status": "pending"
+            },
+            {
+              "id": "transfer",
+              "status": "pending"
+            },
+            {
+              "id": "practice",
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ceval",
+      "version": "正式测试集",
+      "name": "C-Eval",
+      "capability": "chinese",
+      "rank": 2,
+      "score": 60,
+      "numerator": 180,
+      "divisor": 3,
+      "sources": [
+        {
+          "label": "固定版数据与答案开放说明",
+          "url": "https://huggingface.co/datasets/ceval/ceval-exam/tree/617524a00b307ff6f9933702f724131fe12ca7ce"
+        },
+        {
+          "label": "论文的数据拆分与评测口径",
+          "url": "https://arxiv.org/html/2305.08322"
+        }
+      ],
+      "factors": [
+        {
+          "id": "task",
+          "confirmed": 3,
+          "checks": [
+            {
+              "id": "defined",
+              "status": "confirmed",
+              "note": "任务说明列出了输入、预期交付和判断条件。"
+            },
+            {
+              "id": "split",
+              "status": "confirmed",
+              "note": "12,342 道测试题。另有 260 道示例题和 1,346 道验证题，整套共 13,948 道。"
+            },
+            {
+              "id": "breakdown",
+              "status": "confirmed",
+              "note": "官方按 52 科和四个学科组公布题量。"
+            }
+          ]
+        },
+        {
+          "id": "scoring",
+          "confirmed": 3,
+          "checks": [
+            {
+              "id": "metric",
+              "status": "confirmed",
+              "note": "题目按选项正误记分，先算各科正确率再等权平均。C-Eval Hard 是 8 科子集。"
+            },
+            {
+              "id": "verify",
+              "status": "confirmed",
+              "note": "固定版 12,342 道测试题均有选项答案。"
+            },
+            {
+              "id": "audit",
+              "status": "confirmed",
+              "note": "论文描述多轮人工核对题目与选项。"
+            }
+          ]
+        },
+        {
+          "id": "repro",
+          "confirmed": 2,
+          "checks": [
+            {
+              "id": "inputs",
+              "status": "confirmed",
+              "note": "发布了全量正式测试题。"
+            },
+            {
+              "id": "setup",
+              "status": "confirmed",
+              "note": "记录零样例、五样例的提示和答案提取。"
+            },
+            {
+              "id": "records",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "stability",
+          "confirmed": 1,
+          "checks": [
+            {
+              "id": "sensitivity",
+              "status": "confirmed",
+              "note": "论文对比零样例、五样例及思维链等模式。"
+            },
+            {
+              "id": "repeated",
+              "status": "pending"
+            },
+            {
+              "id": "replicated",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "validation",
+          "confirmed": 0,
+          "checks": [
+            {
+              "id": "independent",
+              "status": "pending"
+            },
+            {
+              "id": "transfer",
+              "status": "pending"
+            },
+            {
+              "id": "practice",
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cmmlu",
+      "version": "正式测试集",
+      "name": "CMMLU",
+      "capability": "chinese",
+      "rank": 2,
+      "score": 60,
+      "numerator": 180,
+      "divisor": 3,
+      "sources": [
+        {
+          "label": "固定版题库和答案",
+          "url": "https://github.com/haonan-li/CMMLU/tree/d6e7b716d8ac694f38969a6c0407437d1fded799/data"
+        },
+        {
+          "label": "论文与按科目汇总方法",
+          "url": "https://arxiv.org/html/2306.09212"
+        }
+      ],
+      "factors": [
+        {
+          "id": "task",
+          "confirmed": 3,
+          "checks": [
+            {
+              "id": "defined",
+              "status": "confirmed",
+              "note": "任务说明列出了输入、预期交付和判断条件。"
+            },
+            {
+              "id": "split",
+              "status": "confirmed",
+              "note": "11,582 道测试题。另有 335 道示例题，每科 5 道。整套共 11,917 道。"
+            },
+            {
+              "id": "breakdown",
+              "status": "confirmed",
+              "note": "按 67 科和学科组公开题量、分项成绩。"
+            }
+          ]
+        },
+        {
+          "id": "scoring",
+          "confirmed": 3,
+          "checks": [
+            {
+              "id": "metric",
+              "status": "confirmed",
+              "note": "先算各科正确率，整体成绩按科目等权平均。中国主题子组另报平均正确率。"
+            },
+            {
+              "id": "verify",
+              "status": "confirmed",
+              "note": "固定版 CSV 有每道测试题的参考选项。"
+            },
+            {
+              "id": "audit",
+              "status": "confirmed",
+              "note": "论文记录了对收集题目和答案的质量核查。"
+            }
+          ]
+        },
+        {
+          "id": "repro",
+          "confirmed": 2,
+          "checks": [
+            {
+              "id": "inputs",
+              "status": "confirmed",
+              "note": "正式测试集全量公开。"
+            },
+            {
+              "id": "setup",
+              "status": "confirmed",
+              "note": "论文和代码披露作答提示与选项比较方法。"
+            },
+            {
+              "id": "records",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "stability",
+          "confirmed": 1,
+          "checks": [
+            {
+              "id": "sensitivity",
+              "status": "confirmed",
+              "note": "作者分析改变作答提示和推理设置带来的结果变化。"
+            },
+            {
+              "id": "repeated",
+              "status": "pending"
+            },
+            {
+              "id": "replicated",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "validation",
+          "confirmed": 0,
+          "checks": [
+            {
+              "id": "independent",
+              "status": "pending"
+            },
+            {
+              "id": "transfer",
+              "status": "pending"
+            },
+            {
+              "id": "practice",
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "followbench",
+      "version": "英文公开版",
+      "name": "FollowBench",
+      "capability": "instructions",
+      "rank": 2,
+      "score": 60,
+      "numerator": 180,
+      "divisor": 3,
+      "sources": [
+        {
+          "label": "固定版英文数据",
+          "url": "https://github.com/YJiangcm/FollowBench/tree/6278f4c1377b4eafab737267b8b21acd52ea0e52/data"
+        },
+        {
+          "label": "作者论文与判分协议",
+          "url": "https://arxiv.org/html/2310.20410"
+        }
+      ],
+      "factors": [
+        {
+          "id": "task",
+          "confirmed": 3,
+          "checks": [
+            {
+              "id": "defined",
+              "status": "confirmed",
+              "note": "任务说明列出了输入、预期交付和判断条件。"
+            },
+            {
+              "id": "split",
+              "status": "confirmed",
+              "note": "英文目录共 944 条提示，包含 842 条单类约束组提示及 102 条混合约束组提示。同一基础指令可能出现在多个约束级别。"
+            },
+            {
+              "id": "breakdown",
+              "status": "confirmed",
+              "note": "固定目录按约束类型和级别组织。"
+            }
+          ]
+        },
+        {
+          "id": "scoring",
+          "confirmed": 3,
+          "checks": [
+            {
+              "id": "metric",
+              "status": "confirmed",
+              "note": "HSR 按提示计算全部约束通过的比例。SSR 按同一级别的约束逐条计分。CSL 衡量从第一级起连续满足的级别。"
+            },
+            {
+              "id": "verify",
+              "status": "confirmed",
+              "note": "公开约束目标和规则或模型裁判的判分代码。",
+              "source": "https://github.com/YJiangcm/FollowBench"
+            },
+            {
+              "id": "audit",
+              "status": "confirmed",
+              "note": "论文对比模型裁判与人工判断并报告消融。"
+            }
+          ]
+        },
+        {
+          "id": "repro",
+          "confirmed": 2,
+          "checks": [
+            {
+              "id": "inputs",
+              "status": "confirmed",
+              "note": "入榜的英语版本完整公开，含混合约束组。"
+            },
+            {
+              "id": "setup",
+              "status": "confirmed",
+              "note": "公开运行配置、数据与生成和判分入口。",
+              "source": "https://github.com/YJiangcm/FollowBench"
+            },
+            {
+              "id": "records",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "stability",
+          "confirmed": 1,
+          "checks": [
+            {
+              "id": "sensitivity",
+              "status": "confirmed",
+              "note": "论文报告解码配置变化下的实测。"
+            },
+            {
+              "id": "repeated",
+              "status": "pending"
+            },
+            {
+              "id": "replicated",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "validation",
+          "confirmed": 0,
+          "checks": [
+            {
+              "id": "independent",
+              "status": "pending"
+            },
+            {
+              "id": "transfer",
+              "status": "pending"
+            },
+            {
+              "id": "practice",
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "humaneval-plus",
+      "version": "v0.1.10",
+      "name": "HumanEval+",
+      "capability": "coding",
+      "rank": 2,
+      "score": 60,
+      "numerator": 180,
+      "divisor": 3,
+      "sources": [
+        {
+          "label": "EvalPlus 题库",
+          "url": "https://huggingface.co/datasets/evalplus/humanevalplus"
+        },
+        {
+          "label": "EvalPlus 榜单口径",
+          "url": "https://evalplus.github.io/leaderboard.html"
+        }
+      ],
+      "factors": [
+        {
+          "id": "task",
+          "confirmed": 2,
+          "checks": [
+            {
+              "id": "defined",
+              "status": "confirmed",
+              "note": "任务说明列出了输入、预期交付和判断条件。"
+            },
+            {
+              "id": "split",
+              "status": "confirmed",
+              "note": "164 道公开测试题。在原有 HumanEval 题目上增补测试用例。"
+            },
+            {
+              "id": "breakdown",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "scoring",
+          "confirmed": 3,
+          "checks": [
+            {
+              "id": "metric",
+              "status": "confirmed",
+              "note": "每题等权。原测试和扩展测试均通过才记为成功。发布方榜单用贪心解码计算 pass@1。"
+            },
+            {
+              "id": "verify",
+              "status": "confirmed",
+              "note": "完整题库提供参考实现和额外测试。"
+            },
+            {
+              "id": "audit",
+              "status": "confirmed",
+              "note": "维护者报告了函数契约与测试输入的多次修订。",
+              "source": "https://github.com/evalplus/evalplus"
+            }
+          ]
+        },
+        {
+          "id": "repro",
+          "confirmed": 2,
+          "checks": [
+            {
+              "id": "inputs",
+              "status": "confirmed",
+              "note": "参与计分的 164 题全部公开。"
+            },
+            {
+              "id": "setup",
+              "status": "confirmed",
+              "note": "发布了命令、样例和贪心解码口径。",
+              "source": "https://github.com/evalplus/evalplus"
+            },
+            {
+              "id": "records",
+              "status": "pending",
+              "note": "历史作答包与当前 v0.1.10 题库的提示和运行配置仍待对齐。",
+              "source": "https://github.com/evalplus/evalplus/releases/tag/v0.1.0"
+            }
+          ]
+        },
+        {
+          "id": "stability",
+          "confirmed": 1,
+          "checks": [
+            {
+              "id": "sensitivity",
+              "status": "confirmed",
+              "note": "同一批生成代码可比较基础、扩展测试判定。",
+              "source": "https://github.com/evalplus/evalplus.github.io/blob/4ebfa0d4b62edb942232c723b9d1641fe1d24780/results.json"
+            },
+            {
+              "id": "repeated",
+              "status": "pending"
+            },
+            {
+              "id": "replicated",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "validation",
+          "confirmed": 1,
+          "checks": [
+            {
+              "id": "independent",
+              "status": "pending"
+            },
+            {
+              "id": "transfer",
+              "status": "confirmed",
+              "note": "本项目按发布方留出，在另一套 Python 任务 MBPP+ 上检查排序命中。",
+              "source": "https://github.com/evalplus/evalplus.github.io/blob/4ebfa0d4b62edb942232c723b9d1641fe1d24780/results.json"
+            },
+            {
+              "id": "practice",
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "simpleqa-verified",
+      "version": "Epoch 运行口径",
+      "name": "SimpleQA Verified",
+      "capability": "factual",
+      "rank": 2,
+      "score": 60,
+      "numerator": 180,
+      "divisor": 3,
+      "sources": [
+        {
+          "label": "Google 固定版本题库",
+          "url": "https://huggingface.co/datasets/google/simpleqa-verified/tree/0dc97e0d28d8233463e005cdc4475cc2a13ba2dc"
+        },
+        {
+          "label": "Epoch 运行方法与审查",
+          "url": "https://epoch.ai/benchmarks/simple-qa-verified/review"
+        }
+      ],
+      "factors": [
+        {
+          "id": "task",
+          "confirmed": 3,
+          "checks": [
+            {
+              "id": "defined",
+              "status": "confirmed",
+              "note": "任务说明列出了输入、预期交付和判断条件。"
+            },
+            {
+              "id": "split",
+              "status": "confirmed",
+              "note": "1,000 道公开评测题，覆盖 10 类主题。当前没有非公开留出集。"
+            },
+            {
+              "id": "breakdown",
+              "status": "confirmed",
+              "note": "可核对十类主题及逐题主题标签。"
+            }
+          ]
+        },
+        {
+          "id": "scoring",
+          "confirmed": 3,
+          "checks": [
+            {
+              "id": "metric",
+              "status": "confirmed",
+              "note": "每题等权。答对记 1，答错和未答记 0。Epoch 提示模型在不确定时尽量猜测。"
+            },
+            {
+              "id": "verify",
+              "status": "confirmed",
+              "note": "完整参考答案、支持链接和判分提示可查。"
+            },
+            {
+              "id": "audit",
+              "status": "confirmed",
+              "note": "Epoch 分层抽样核对题目、参考答案及评分要求。",
+              "experiment": "simpleqa-review",
+              "source": "https://epoch.ai/benchmarks/simple-qa-verified/review"
+            }
+          ]
+        },
+        {
+          "id": "repro",
+          "confirmed": 2,
+          "checks": [
+            {
+              "id": "inputs",
+              "status": "confirmed",
+              "note": "固定版 CSV 提供全部 1,000 道评测题。"
+            },
+            {
+              "id": "setup",
+              "status": "confirmed",
+              "note": "Epoch 记录单轮无工具、尽量猜测和裁判运行条件。",
+              "source": "https://epoch.ai/benchmarks/simple-qa-verified/review"
+            },
+            {
+              "id": "records",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "stability",
+          "confirmed": 0,
+          "checks": [
+            {
+              "id": "sensitivity",
+              "status": "pending"
+            },
+            {
+              "id": "repeated",
+              "status": "pending"
+            },
+            {
+              "id": "replicated",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "validation",
+          "confirmed": 1,
+          "checks": [
+            {
+              "id": "independent",
+              "status": "confirmed",
+              "note": "Epoch 对原作者发布的题库另做抽样审查。",
+              "experiment": "simpleqa-review",
+              "source": "https://epoch.ai/benchmarks/simple-qa-verified/review"
+            },
+            {
+              "id": "transfer",
+              "status": "pending"
+            },
+            {
+              "id": "practice",
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ifeval",
+      "version": "原版",
+      "name": "IFEval",
+      "capability": "instructions",
+      "rank": 7,
+      "score": 53.333333333333336,
+      "numerator": 160,
+      "divisor": 3,
+      "sources": [
+        {
+          "label": "Google 固定版题库",
+          "url": "https://huggingface.co/datasets/google/IFEval/tree/966cd89545d6b6acfd7638bc708b98261ca58e84"
+        },
+        {
+          "label": "论文与四项通过率定义",
+          "url": "https://arxiv.org/html/2311.07911#S2.SS2"
+        }
+      ],
+      "factors": [
+        {
+          "id": "task",
+          "confirmed": 3,
+          "checks": [
+            {
+              "id": "defined",
+              "status": "confirmed",
+              "note": "任务说明列出了输入、预期交付和判断条件。"
+            },
+            {
+              "id": "split",
+              "status": "confirmed",
+              "note": "541 条公开评测提示，覆盖 25 种约束。305 条含 1 个约束，179 条含 2 个，57 条含 3 个。"
+            },
+            {
+              "id": "breakdown",
+              "status": "confirmed",
+              "note": "25 种约束，公开提示可按一至三项约束拆分。"
+            }
+          ]
+        },
+        {
+          "id": "scoring",
+          "confirmed": 2,
+          "checks": [
+            {
+              "id": "metric",
+              "status": "confirmed",
+              "note": "按提示计分时，全部约束通过才给该提示 1 分。按约束计分时，每条约束分别计分。"
+            },
+            {
+              "id": "verify",
+              "status": "confirmed",
+              "note": "公开逐条规则判分器及参数。",
+              "source": "https://github.com/google-research/google-research/tree/master/instruction_following_eval"
+            },
+            {
+              "id": "audit",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "repro",
+          "confirmed": 2,
+          "checks": [
+            {
+              "id": "inputs",
+              "status": "confirmed",
+              "note": "固定版公开 541 条提示。"
+            },
+            {
+              "id": "setup",
+              "status": "confirmed",
+              "note": "论文和运行代码公开严格、宽松两套设定。"
+            },
+            {
+              "id": "records",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "stability",
+          "confirmed": 1,
+          "checks": [
+            {
+              "id": "sensitivity",
+              "status": "confirmed",
+              "note": "论文同表报告严格及宽松口径的实测结果。"
+            },
+            {
+              "id": "repeated",
+              "status": "pending"
+            },
+            {
+              "id": "replicated",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "validation",
+          "confirmed": 0,
+          "checks": [
+            {
+              "id": "independent",
+              "status": "pending"
+            },
+            {
+              "id": "transfer",
+              "status": "pending"
+            },
+            {
+              "id": "practice",
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "longbench-v2",
+      "version": "v2",
+      "name": "LongBench",
+      "capability": "context",
+      "rank": 7,
+      "score": 53.333333333333336,
+      "numerator": 160,
+      "divisor": 3,
+      "sources": [
+        {
+          "label": "项目页、任务分类和排行榜",
+          "url": "https://longbench2.github.io/"
+        },
+        {
+          "label": "作者发布的题库",
+          "url": "https://huggingface.co/datasets/zai-org/LongBench-v2"
+        }
+      ],
+      "factors": [
+        {
+          "id": "task",
+          "confirmed": 3,
+          "checks": [
+            {
+              "id": "defined",
+              "status": "confirmed",
+              "note": "任务说明列出了输入、预期交付和判断条件。"
+            },
+            {
+              "id": "split",
+              "status": "confirmed",
+              "note": "503 道选择题，可按六类任务、长度和难度查看。数据托管页的 train 标签是文件拆分名，这 503 题用于论文评测。"
+            },
+            {
+              "id": "breakdown",
+              "status": "confirmed",
+              "note": "公开六类任务、难度和长度分组。"
+            }
+          ]
+        },
+        {
+          "id": "scoring",
+          "confirmed": 2,
+          "checks": [
+            {
+              "id": "metric",
+              "status": "confirmed",
+              "note": "每道题的选项正误计 1 或 0，整体按题平均并报告子组。"
+            },
+            {
+              "id": "verify",
+              "status": "confirmed",
+              "note": "公开四个选项、参考答案及评分代码。"
+            },
+            {
+              "id": "audit",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "repro",
+          "confirmed": 2,
+          "checks": [
+            {
+              "id": "inputs",
+              "status": "confirmed",
+              "note": "公开全部 503 道评测题与上下文。"
+            },
+            {
+              "id": "setup",
+              "status": "confirmed",
+              "note": "提供直接回答、检索与思维链设置说明。"
+            },
+            {
+              "id": "records",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "stability",
+          "confirmed": 1,
+          "checks": [
+            {
+              "id": "sensitivity",
+              "status": "confirmed",
+              "note": "作者实测直接回答、思维链和检索等配置。"
+            },
+            {
+              "id": "repeated",
+              "status": "pending"
+            },
+            {
+              "id": "replicated",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "validation",
+          "confirmed": 0,
+          "checks": [
+            {
+              "id": "independent",
+              "status": "pending"
+            },
+            {
+              "id": "transfer",
+              "status": "pending"
+            },
+            {
+              "id": "practice",
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mbpp-plus",
+      "version": "v0.2.0",
+      "name": "MBPP+",
+      "capability": "coding",
+      "rank": 7,
+      "score": 53.333333333333336,
+      "numerator": 160,
+      "divisor": 3,
+      "sources": [
+        {
+          "label": "EvalPlus 题库",
+          "url": "https://huggingface.co/datasets/evalplus/mbppplus"
+        },
+        {
+          "label": "EvalPlus 榜单口径",
+          "url": "https://evalplus.github.io/leaderboard.html"
+        },
+        {
+          "label": "维护者的版本说明",
+          "url": "https://github.com/evalplus/evalplus/releases"
+        }
+      ],
+      "factors": [
+        {
+          "id": "task",
+          "confirmed": 2,
+          "checks": [
+            {
+              "id": "defined",
+              "status": "confirmed",
+              "note": "任务说明列出了输入、预期交付和判断条件。"
+            },
+            {
+              "id": "split",
+              "status": "confirmed",
+              "note": "378 道公开测试题。原始测试与扩展测试在同一题上运行。"
+            },
+            {
+              "id": "breakdown",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "scoring",
+          "confirmed": 3,
+          "checks": [
+            {
+              "id": "metric",
+              "status": "confirmed",
+              "note": "每题等权。单次生成必须满足该题的测试要求。发布方榜单用贪心解码计算 pass@1。"
+            },
+            {
+              "id": "verify",
+              "status": "confirmed",
+              "note": "固定版提供参考实现、原始和补充测试。"
+            },
+            {
+              "id": "audit",
+              "status": "confirmed",
+              "note": "维护者移除有问题的题，题库从 399 道调整为 378 道。",
+              "source": "https://github.com/evalplus/evalplus"
+            }
+          ]
+        },
+        {
+          "id": "repro",
+          "confirmed": 2,
+          "checks": [
+            {
+              "id": "inputs",
+              "status": "confirmed",
+              "note": "官方题库含 378 道可获取的测试题。"
+            },
+            {
+              "id": "setup",
+              "status": "confirmed",
+              "note": "发布了命令、样例和贪心解码口径。",
+              "source": "https://github.com/evalplus/evalplus"
+            },
+            {
+              "id": "records",
+              "status": "pending",
+              "note": "历史作答包有 399 道题，当前榜单题库为 378 道。逐题映射及运行配置待确认。",
+              "source": "https://github.com/evalplus/evalplus/releases/tag/v0.2.0"
+            }
+          ]
+        },
+        {
+          "id": "stability",
+          "confirmed": 1,
+          "checks": [
+            {
+              "id": "sensitivity",
+              "status": "confirmed",
+              "note": "官方榜支持查看同一模型在原测试与补充测试上的成绩。",
+              "source": "https://evalplus.github.io/leaderboard.html"
+            },
+            {
+              "id": "repeated",
+              "status": "pending"
+            },
+            {
+              "id": "replicated",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "validation",
+          "confirmed": 0,
+          "checks": [
+            {
+              "id": "independent",
+              "status": "pending"
+            },
+            {
+              "id": "transfer",
+              "status": "pending"
+            },
+            {
+              "id": "practice",
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ruler",
+      "version": "论文配置",
+      "name": "RULER",
+      "capability": "context",
+      "rank": 7,
+      "score": 53.333333333333336,
+      "numerator": 160,
+      "divisor": 3,
+      "sources": [
+        {
+          "label": "NVIDIA 生成与评分代码",
+          "url": "https://github.com/NVIDIA/RULER"
+        },
+        {
+          "label": "论文的长度和抽样配置",
+          "url": "https://arxiv.org/html/2404.06654"
+        }
+      ],
+      "factors": [
+        {
+          "id": "task",
+          "confirmed": 3,
+          "checks": [
+            {
+              "id": "defined",
+              "status": "confirmed",
+              "note": "任务说明列出了输入、预期交付和判断条件。"
+            },
+            {
+              "id": "split",
+              "status": "confirmed",
+              "note": "论文设置有 13 种任务与 6 档文本长度。每组合生成 500 样本，全规格合计 39,000 条。"
+            },
+            {
+              "id": "breakdown",
+              "status": "confirmed",
+              "note": "论文按 13 项任务和六档长度报告。"
+            }
+          ]
+        },
+        {
+          "id": "scoring",
+          "confirmed": 2,
+          "checks": [
+            {
+              "id": "metric",
+              "status": "confirmed",
+              "note": "按任务规则检查目标内容命中。每个长度内把 13 项任务的正确率等权平均。"
+            },
+            {
+              "id": "verify",
+              "status": "confirmed",
+              "note": "公开生成目标答案及判分代码。"
+            },
+            {
+              "id": "audit",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "repro",
+          "confirmed": 2,
+          "checks": [
+            {
+              "id": "inputs",
+              "status": "confirmed",
+              "note": "可用官方生成器生成全规格样本。"
+            },
+            {
+              "id": "setup",
+              "status": "confirmed",
+              "note": "公布各长度、任务、抽样与解码设置。"
+            },
+            {
+              "id": "records",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "stability",
+          "confirmed": 1,
+          "checks": [
+            {
+              "id": "sensitivity",
+              "status": "confirmed",
+              "note": "保持任务类型，改变上下文长度后报告结果变化。"
+            },
+            {
+              "id": "repeated",
+              "status": "pending"
+            },
+            {
+              "id": "replicated",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "validation",
+          "confirmed": 0,
+          "checks": [
+            {
+              "id": "independent",
+              "status": "pending"
+            },
+            {
+              "id": "transfer",
+              "status": "pending"
+            },
+            {
+              "id": "practice",
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "simpleqa",
+      "version": "原版",
+      "name": "SimpleQA",
+      "capability": "factual",
+      "rank": 7,
+      "score": 53.333333333333336,
+      "numerator": 160,
+      "divisor": 3,
+      "sources": [
+        {
+          "label": "OpenAI 发布说明与数据",
+          "url": "https://openai.com/index/introducing-simpleqa/"
+        }
+      ],
+      "factors": [
+        {
+          "id": "task",
+          "confirmed": 3,
+          "checks": [
+            {
+              "id": "defined",
+              "status": "confirmed",
+              "note": "任务说明列出了输入、预期交付和判断条件。"
+            },
+            {
+              "id": "split",
+              "status": "confirmed",
+              "note": "4,326 道公开评测题，按主题标记。作者另抽样核查了 1,000 题的参考答案。"
+            },
+            {
+              "id": "breakdown",
+              "status": "confirmed",
+              "note": "作者提供按主题拆分的题量统计。"
+            }
+          ]
+        },
+        {
+          "id": "scoring",
+          "confirmed": 3,
+          "checks": [
+            {
+              "id": "metric",
+              "status": "confirmed",
+              "note": "每题等权。模型裁判标记答对、答错或未答，可分别报告三类占比。"
+            },
+            {
+              "id": "verify",
+              "status": "confirmed",
+              "note": "公开参考答案与三类判定标准。"
+            },
+            {
+              "id": "audit",
+              "status": "confirmed",
+              "note": "第三位标注者独立抽查 1,000 题，作者复核了分歧。"
+            }
+          ]
+        },
+        {
+          "id": "repro",
+          "confirmed": 2,
+          "checks": [
+            {
+              "id": "inputs",
+              "status": "confirmed",
+              "note": "发布完整 4,326 题。"
+            },
+            {
+              "id": "setup",
+              "status": "confirmed",
+              "note": "公开无浏览运行的设置及模型判分提示。"
+            },
+            {
+              "id": "records",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "stability",
+          "confirmed": 0,
+          "checks": [
+            {
+              "id": "sensitivity",
+              "status": "pending"
+            },
+            {
+              "id": "repeated",
+              "status": "pending"
+            },
+            {
+              "id": "replicated",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "validation",
+          "confirmed": 0,
+          "checks": [
+            {
+              "id": "independent",
+              "status": "pending"
+            },
+            {
+              "id": "transfer",
+              "status": "pending"
+            },
+            {
+              "id": "practice",
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "svamp",
+      "version": "挑战测试集",
+      "name": "SVAMP",
+      "capability": "math",
+      "rank": 7,
+      "score": 53.333333333333336,
+      "numerator": 160,
+      "divisor": 3,
+      "sources": [
+        {
+          "label": "作者的公开数据及实验协议",
+          "url": "https://github.com/arkilpatel/SVAMP"
+        }
+      ],
+      "factors": [
+        {
+          "id": "task",
+          "confirmed": 3,
+          "checks": [
+            {
+              "id": "defined",
+              "status": "confirmed",
+              "note": "任务说明列出了输入、预期交付和判断条件。"
+            },
+            {
+              "id": "split",
+              "status": "confirmed",
+              "note": "主挑战口径使用 1,000 道 SVAMP 题。作者另报告训练于其他题库及交叉验证的设置。"
+            },
+            {
+              "id": "breakdown",
+              "status": "confirmed",
+              "note": "公开题目带运算类型字段，论文还说明了改变问法和题目结构的构造方式。"
+            }
+          ]
+        },
+        {
+          "id": "scoring",
+          "confirmed": 2,
+          "checks": [
+            {
+              "id": "metric",
+              "status": "confirmed",
+              "note": "以预测答案是否正确为准，每题等权。"
+            },
+            {
+              "id": "verify",
+              "status": "confirmed",
+              "note": "公开参考答案、算式和评分代码。"
+            },
+            {
+              "id": "audit",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "repro",
+          "confirmed": 2,
+          "checks": [
+            {
+              "id": "inputs",
+              "status": "confirmed",
+              "note": "挑战集 1,000 题公开。"
+            },
+            {
+              "id": "setup",
+              "status": "confirmed",
+              "note": "作者公开了各实验的训练数据与复现设置。"
+            },
+            {
+              "id": "records",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "stability",
+          "confirmed": 1,
+          "checks": [
+            {
+              "id": "sensitivity",
+              "status": "confirmed",
+              "note": "作者对比删除问题、调整题目结构前后的结果。"
+            },
+            {
+              "id": "repeated",
+              "status": "pending"
+            },
+            {
+              "id": "replicated",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "validation",
+          "confirmed": 0,
+          "checks": [
+            {
+              "id": "independent",
+              "status": "pending"
+            },
+            {
+              "id": "transfer",
+              "status": "pending"
+            },
+            {
+              "id": "practice",
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "omniscience",
+      "version": "v1.1",
+      "name": "AA-Omniscience",
+      "capability": "factual",
+      "rank": 13,
+      "score": 46.666666666666664,
+      "numerator": 140,
+      "divisor": 3,
+      "sources": [
+        {
+          "label": "Artificial Analysis 计分方法",
+          "url": "https://artificialanalysis.ai/evaluations/omniscience"
+        },
+        {
+          "label": "公开子集固定版本",
+          "url": "https://huggingface.co/datasets/ArtificialAnalysis/AA-Omniscience-Public-v1.1/tree/1f9cbcec472000b28f9782205f1ef9498b45bd21"
+        }
+      ],
+      "factors": [
+        {
+          "id": "task",
+          "confirmed": 3,
+          "checks": [
+            {
+              "id": "defined",
+              "status": "confirmed",
+              "note": "任务说明列出了输入、预期交付和判断条件。"
+            },
+            {
+              "id": "split",
+              "status": "confirmed",
+              "note": "300 道公开题，2,700 道非公开题。公开子集经过挑选，以接近全量表现。"
+            },
+            {
+              "id": "breakdown",
+              "status": "confirmed",
+              "note": "六个领域分别有组织的分项及公开题。"
+            }
+          ]
+        },
+        {
+          "id": "scoring",
+          "confirmed": 2,
+          "checks": [
+            {
+              "id": "metric",
+              "status": "confirmed",
+              "note": "每题等权。答对 +1，答错 −1，部分正确或未答 0。得分总和除以 3,000，再乘 100。"
+            },
+            {
+              "id": "verify",
+              "status": "unavailable",
+              "note": "参考答案随公开的 300 题提供。其余题及判分材料由发布方保留。",
+              "source": "https://artificialanalysis.ai/evaluations/omniscience"
+            },
+            {
+              "id": "audit",
+              "status": "confirmed",
+              "note": "v1.1 修订含糊或有误的问题。",
+              "source": "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
+            }
+          ]
+        },
+        {
+          "id": "repro",
+          "confirmed": 1,
+          "checks": [
+            {
+              "id": "inputs",
+              "status": "unavailable",
+              "note": "公开版只有 300 道，发布方保留另外 2,700 道。",
+              "source": "https://huggingface.co/datasets/ArtificialAnalysis/AA-Omniscience-Public-v1.1"
+            },
+            {
+              "id": "setup",
+              "status": "confirmed",
+              "note": "评测方法说明所用裁判、推理配置和分项计分口径。",
+              "source": "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
+            },
+            {
+              "id": "records",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "stability",
+          "confirmed": 1,
+          "checks": [
+            {
+              "id": "sensitivity",
+              "status": "confirmed",
+              "note": "固定同一批作答，比较改变错答扣分前后的模型先后。",
+              "experiment": "qa-penalty"
+            },
+            {
+              "id": "repeated",
+              "status": "pending"
+            },
+            {
+              "id": "replicated",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "validation",
+          "confirmed": 0,
+          "checks": [
+            {
+              "id": "independent",
+              "status": "pending"
+            },
+            {
+              "id": "transfer",
+              "status": "pending"
+            },
+            {
+              "id": "practice",
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "infographicvqa",
+      "version": "官方测试",
+      "name": "InfographicVQA",
+      "capability": "vision",
+      "rank": 13,
+      "score": 46.666666666666664,
+      "numerator": 140,
+      "divisor": 3,
+      "sources": [
+        {
+          "label": "发布方的任务和获取方式",
+          "url": "https://www.docvqa.org/datasets/infographicvqa"
+        },
+        {
+          "label": "论文中的拆分与 ANLS",
+          "url": "https://arxiv.org/html/2104.12756"
+        }
+      ],
+      "factors": [
+        {
+          "id": "task",
+          "confirmed": 3,
+          "checks": [
+            {
+              "id": "defined",
+              "status": "confirmed",
+              "note": "任务说明列出了输入、预期交付和判断条件。"
+            },
+            {
+              "id": "split",
+              "status": "confirmed",
+              "note": "按图像分为训练、验证、测试。官方测试计入 3,288 道题，来自 579 张图片。"
+            },
+            {
+              "id": "breakdown",
+              "status": "confirmed",
+              "note": "论文按答案来源、证据及所需操作统计题目。"
+            }
+          ]
+        },
+        {
+          "id": "scoring",
+          "confirmed": 1,
+          "checks": [
+            {
+              "id": "metric",
+              "status": "confirmed",
+              "note": "用 ANLS 比较预测与参考答案。无序多段答案允许不同顺序，最后按题平均。"
+            },
+            {
+              "id": "verify",
+              "status": "pending"
+            },
+            {
+              "id": "audit",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "repro",
+          "confirmed": 2,
+          "checks": [
+            {
+              "id": "inputs",
+              "status": "confirmed",
+              "note": "官方挑战平台提供完整评测输入的获取入口。"
+            },
+            {
+              "id": "setup",
+              "status": "confirmed",
+              "note": "论文描述固定划分和可复现的基线设置。"
+            },
+            {
+              "id": "records",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "stability",
+          "confirmed": 1,
+          "checks": [
+            {
+              "id": "sensitivity",
+              "status": "confirmed",
+              "note": "作者实测移除图像输入和改变视觉信息的影响。"
+            },
+            {
+              "id": "repeated",
+              "status": "pending"
+            },
+            {
+              "id": "replicated",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "validation",
+          "confirmed": 0,
+          "checks": [
+            {
+              "id": "independent",
+              "status": "pending"
+            },
+            {
+              "id": "transfer",
+              "status": "pending"
+            },
+            {
+              "id": "practice",
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "docvqa",
+      "version": "单页 · 官方测试",
+      "name": "DocVQA",
+      "capability": "vision",
+      "rank": 15,
+      "score": 40,
+      "numerator": 120,
+      "divisor": 3,
+      "sources": [
+        {
+          "label": "发布方的任务和获取方式",
+          "url": "https://www.docvqa.org/datasets/docvqa"
+        },
+        {
+          "label": "论文中的拆分与计分",
+          "url": "https://arxiv.org/html/2007.00398"
+        }
+      ],
+      "factors": [
+        {
+          "id": "task",
+          "confirmed": 3,
+          "checks": [
+            {
+              "id": "defined",
+              "status": "confirmed",
+              "note": "任务说明列出了输入、预期交付和判断条件。"
+            },
+            {
+              "id": "split",
+              "status": "confirmed",
+              "note": "按文档图像划分，避免同一图像的题跨拆分。官方测试计入 5,188 道题。"
+            },
+            {
+              "id": "breakdown",
+              "status": "confirmed",
+              "note": "论文按问题类型报告覆盖与结果。"
+            }
+          ]
+        },
+        {
+          "id": "scoring",
+          "confirmed": 1,
+          "checks": [
+            {
+              "id": "metric",
+              "status": "confirmed",
+              "note": "按参考答案计算归一化编辑相似度，低于相似度阈值的响应为 0，最后按题平均。"
+            },
+            {
+              "id": "verify",
+              "status": "pending"
+            },
+            {
+              "id": "audit",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "repro",
+          "confirmed": 2,
+          "checks": [
+            {
+              "id": "inputs",
+              "status": "confirmed",
+              "note": "官方挑战平台提供完整评测输入的获取入口。"
+            },
+            {
+              "id": "setup",
+              "status": "confirmed",
+              "note": "公布图像与题目输入、OCR 设置和测试提交方法。"
+            },
+            {
+              "id": "records",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "stability",
+          "confirmed": 0,
+          "checks": [
+            {
+              "id": "sensitivity",
+              "status": "pending"
+            },
+            {
+              "id": "repeated",
+              "status": "pending"
+            },
+            {
+              "id": "replicated",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "validation",
+          "confirmed": 0,
+          "checks": [
+            {
+              "id": "independent",
+              "status": "pending"
+            },
+            {
+              "id": "transfer",
+              "status": "pending"
+            },
+            {
+              "id": "practice",
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gsm8k",
+      "version": "main 测试集",
+      "name": "GSM8K",
+      "capability": "math",
+      "rank": 15,
+      "score": 40,
+      "numerator": 120,
+      "divisor": 3,
+      "sources": [
+        {
+          "label": "OpenAI 原始数据与说明",
+          "url": "https://github.com/openai/grade-school-math"
+        },
+        {
+          "label": "OpenAI 数据拆分",
+          "url": "https://huggingface.co/datasets/openai/gsm8k"
+        }
+      ],
+      "factors": [
+        {
+          "id": "task",
+          "confirmed": 2,
+          "checks": [
+            {
+              "id": "defined",
+              "status": "confirmed",
+              "note": "任务说明列出了输入、预期交付和判断条件。"
+            },
+            {
+              "id": "split",
+              "status": "confirmed",
+              "note": "固定题库。训练集用于示例、训练或开发，测试集用于最终计分。"
+            },
+            {
+              "id": "breakdown",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "scoring",
+          "confirmed": 2,
+          "checks": [
+            {
+              "id": "metric",
+              "status": "confirmed",
+              "note": "逐题比较提取后的最终数值并等权平均。"
+            },
+            {
+              "id": "verify",
+              "status": "confirmed",
+              "note": "官方题库提供参考解法和可提取的最终数值。"
+            },
+            {
+              "id": "audit",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "repro",
+          "confirmed": 2,
+          "checks": [
+            {
+              "id": "inputs",
+              "status": "confirmed",
+              "note": "main 测试集 1,319 道题公开可取。"
+            },
+            {
+              "id": "setup",
+              "status": "confirmed",
+              "note": "发布方公开评估实现和参考答案提取。",
+              "source": "https://github.com/openai/grade-school-math"
+            },
+            {
+              "id": "records",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "stability",
+          "confirmed": 0,
+          "checks": [
+            {
+              "id": "sensitivity",
+              "status": "pending"
+            },
+            {
+              "id": "repeated",
+              "status": "pending"
+            },
+            {
+              "id": "replicated",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "validation",
+          "confirmed": 0,
+          "checks": [
+            {
+              "id": "independent",
+              "status": "pending"
+            },
+            {
+              "id": "transfer",
+              "status": "pending"
+            },
+            {
+              "id": "practice",
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "terminal-2",
+      "version": "2.0",
+      "name": "Terminal-Bench",
+      "capability": "terminal",
+      "rank": 15,
+      "score": 40,
+      "numerator": 120,
+      "divisor": 3,
+      "sources": [
+        {
+          "label": "Terminal-Bench 2.0 发布说明",
+          "url": "https://www.tbench.ai/news/announcement-2-0"
+        },
+        {
+          "label": "Harbor 公开任务集",
+          "url": "https://hub.harborframework.com/datasets/terminal-bench/terminal-bench-2/latest?tab=tasks"
+        }
+      ],
+      "factors": [
+        {
+          "id": "task",
+          "confirmed": 2,
+          "checks": [
+            {
+              "id": "defined",
+              "status": "confirmed",
+              "note": "任务说明列出了输入、预期交付和判断条件。"
+            },
+            {
+              "id": "split",
+              "status": "confirmed",
+              "note": "89 项公开任务，各自配有环境与验证器。"
+            },
+            {
+              "id": "breakdown",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "scoring",
+          "confirmed": 2,
+          "checks": [
+            {
+              "id": "metric",
+              "status": "confirmed",
+              "note": "任务验证器判定是否完成。按任务汇总解决率，具体复跑条件取决于提交配置。"
+            },
+            {
+              "id": "verify",
+              "status": "confirmed",
+              "note": "各题任务包带验证器与环境。"
+            },
+            {
+              "id": "audit",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "repro",
+          "confirmed": 2,
+          "checks": [
+            {
+              "id": "inputs",
+              "status": "confirmed",
+              "note": "Harbor 发布 2.0 全量 89 个任务。"
+            },
+            {
+              "id": "setup",
+              "status": "confirmed",
+              "note": "发布方随版本提供 Harbor 运行方法。"
+            },
+            {
+              "id": "records",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "stability",
+          "confirmed": 0,
+          "checks": [
+            {
+              "id": "sensitivity",
+              "status": "pending"
+            },
+            {
+              "id": "repeated",
+              "status": "pending"
+            },
+            {
+              "id": "replicated",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "validation",
+          "confirmed": 0,
+          "checks": [
+            {
+              "id": "independent",
+              "status": "pending"
+            },
+            {
+              "id": "transfer",
+              "status": "pending"
+            },
+            {
+              "id": "practice",
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "inputHashes": {
+    "../复算首轮.py": "2f3728791283e7307553c54fe08b4b7a26e5588d1a2cccb11b7322b6f3063ff9",
+    "../校准评测.py": "8e083ef96c29641e8ded193a0517dc97240b01428b29d1fc28278f8f78b4cb43",
+    "../首轮证据/SHA256.json": "3c48530952b317a428c94dfadd30849f5178c7017901fb8a0c7796fe225bebf0",
+    "../首轮证据/aa_public.csv": "f4fbdd1ddf906d16b39899f7aaf1c96375135ac8f12ab83dd1dd41997b5cc0d7",
+    "../首轮证据/aihot_snapshot.json": "89cf9262a2d98c8712af1d8d53ea418f9884507f9750f429e3762daf1ef578bd",
+    "../首轮证据/epoch_simpleqa.csv": "cd6bd38badd60b6c02f698da30e7ebec4702492dac904903eb1922015eba0063",
+    "../首轮证据/evalplus_results.json": "e6837dc3b94f32cb1da0ced012e52edc4a722007b684df5b63da029bbd3b46d2",
+    "../首轮证据/primary.json": "56aa137989f3e2eb06cc3d941d131efe42460f427e340fb44a44abf10fcf6dec",
+    "../首轮证据/vals_trials.json": "00b00a08c33e5c0749d368ac346ca987bee30db150cbcae4f1a37ce381535992",
+    "../首轮证据/复算摘要.json": "74aa848e85e352e42049f1a1004973789706d525c2bd970199ca4f6d3e81d5ed",
+    "prepare_data.py": "b99050fa3fae21464a002b3c309e53bcc1743a815d1f43339ddd714816ae36f4",
+    "scripts/make-release.mjs": "28370bf3b2b5d1e42a5ab31b6e2127b3d7f37675a2617b366500d91a7214d36f",
+    "src/audit.ts": "3788e9773da04beab9684aa09ad31096d8efa3e5c53c616a6a136b432cecc026",
+    "src/capability-design.ts": "763f4fe533772247a4cfaab633421573162956105507d5bf73b3e7d341b54a76",
+    "src/catalog.ts": "d77bd9a1ad62be7d9cab4fe4eba8c7bd6e19c3a19d0d80b80099a26633217f94",
+    "src/evidence.generated.json": "9a40b60342a46e86915855b229e4b92566bba4276b0454c704f161458e9b37e1",
+    "src/experiments.ts": "33e58209ba2859e3d8ec522eb9a80125bcc1234f28de370e3b4ebd324d9ff7ff",
+    "src/grader-audit.json": "bea4f3072c10188faa5e2804439de84a3bccc0f6ee27e46e02fb6000c82fc3d5",
+    "src/protocol.ts": "7b6691320f2934f8bc554c58b533806ebe5f87a8db81b14262a34fa872e28029",
+    "src/quality-evidence.json": "c82d2e7779391d2c833336992d9b0098905eb695426d1ea25db10648ee811fef",
+    "src/quality.ts": "e75979d8dfb0945db5bb70d25a2f5473a95745756bddeebc753134dba76db7b9",
+    "src/release-input.ts": "12948f3149f7cf76ac929bec8a788946c809ea3aed88e54f8c91a47c2ec969c8",
+    "src/tasks.ts": "ecd082eb8fc0b5463ae67944dcc6bb9d843b6800225201ed33ffedd9ad0e67f7"
+  }
+}

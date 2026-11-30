@@ -1,0 +1,992 @@
+{
+  "sha256_upstream": {
+    "https://epoch.ai/data/benchmark_data.zip": "f020f0e3a8013b5fe5442c43f832b022511e3edb81f66b9616367960bc4020d4",
+    "https://huggingface.co/datasets/ArtificialAnalysis/AA-Omniscience-Public-v1.1/resolve/1f9cbcec472000b28f9782205f1ef9498b45bd21/AA-Omniscience_dataset_public.csv": "f4fbdd1ddf906d16b39899f7aaf1c96375135ac8f12ab83dd1dd41997b5cc0d7",
+    "https://artificialanalysis.ai/evaluations/omniscience": "57d645cc251ee7b9621becb4c71039c90e62b2e0b744c804868c06e5d6b157aa",
+    "https://artificialanalysis.ai/evaluations/terminalbench-4-0": "cd452988c8996777037dc576b91dd72c782d8c9f4cb888f9c3e589a4becbcdc1",
+    "https://www.vals.ai/benchmarks/terminal-bench-4": "77172f62afd4b610976919434809aaf900757ff529c7a767c68332ef6cef2c4a",
+    "https://epoch.ai/benchmarks/simple-qa-verified/review": "c0a85a5684985b2eafcdd2b34b2052bd3cc0dfc24bb4ab29be7fc401e3961c2b",
+    "https://huggingface.co/datasets/google/simpleqa-verified/resolve/0dc97e0d28d8233463e005cdc4475cc2a13ba2dc/simpleqa_verified.csv": "b5db21155444763543fe31b67e7cf28ce2bb225742a5b889421c5f182e2f92f5"
+  },
+  "qa_aa": [
+    {
+      "model": "claude-fable-5-2",
+      "release": "claude-fable-5-2",
+      "effort": "max",
+      "net": 66.7666666666667,
+      "accuracy": 0.7913333333333333,
+      "hallucination": 0.5926517571884984,
+      "groups": {
+        "public": {
+          "netScore": 64.33333333333333,
+          "accuracy": 0.7733333333333333,
+          "hallucinationRate": 0.5735294117647058
+        },
+        "private": {
+          "netScore": 67.03703703703704,
+          "accuracy": 0.7933333333333333,
+          "hallucinationRate": 0.5949820788530465
+        }
+      }
+    },
+    {
+      "model": "gpt-6-2-astra",
+      "release": "gpt-6-2-astra",
+      "effort": "max",
+      "net": 50,
+      "accuracy": 0.6856666666666666,
+      "hallucination": 0.5906680805938495,
+      "groups": {
+        "public": {
+          "netScore": 51.666666666666664,
+          "accuracy": 0.6933333333333334,
+          "hallucinationRate": 0.5760869565217391
+        },
+        "private": {
+          "netScore": 49.81481481481482,
+          "accuracy": 0.6848148148148148,
+          "hallucinationRate": 0.5922444183313749
+        }
+      }
+    },
+    {
+      "model": "gemini-4-neon",
+      "release": "gemini-4-neon",
+      "effort": "xhigh",
+      "net": 54.7666666666667,
+      "accuracy": 0.6046666666666667,
+      "hallucination": 0.14418212478920742,
+      "groups": {
+        "public": {
+          "netScore": 57,
+          "accuracy": 0.6066666666666667,
+          "hallucinationRate": 0.09322033898305085
+        },
+        "private": {
+          "netScore": 54.51851851851852,
+          "accuracy": 0.6044444444444445,
+          "hallucinationRate": 0.149812734082397
+        }
+      }
+    },
+    {
+      "model": "gemini-4-carbon",
+      "release": "gemini-4-carbon",
+      "effort": "high",
+      "net": 53.5,
+      "accuracy": 0.5826666666666667,
+      "hallucination": 0.11421725239616613,
+      "groups": {
+        "public": {
+          "netScore": 55,
+          "accuracy": 0.5933333333333334,
+          "hallucinationRate": 0.10655737704918032
+        },
+        "private": {
+          "netScore": 53.333333333333336,
+          "accuracy": 0.5814814814814815,
+          "hallucinationRate": 0.11504424778761062
+        }
+      }
+    },
+    {
+      "model": "claude-opus-5-5",
+      "release": "claude-opus-5-5",
+      "effort": "max",
+      "net": 48.1333333333333,
+      "accuracy": 0.655,
+      "hallucination": 0.5033816425120773,
+      "groups": {
+        "public": {
+          "netScore": 49,
+          "accuracy": 0.6633333333333333,
+          "hallucinationRate": 0.5148514851485149
+        },
+        "private": {
+          "netScore": 48.03703703703704,
+          "accuracy": 0.654074074074074,
+          "hallucinationRate": 0.5021413276231264
+        }
+      }
+    },
+    {
+      "model": "gpt-6-2-sol",
+      "release": "gpt-6-2-sol",
+      "effort": "max",
+      "net": 40.3666666666667,
+      "accuracy": 0.6163333333333333,
+      "hallucination": 0.5543006081668115,
+      "groups": {
+        "public": {
+          "netScore": 38.333333333333336,
+          "accuracy": 0.61,
+          "hallucinationRate": 0.5811965811965812
+        },
+        "private": {
+          "netScore": 40.592592592592595,
+          "accuracy": 0.617037037037037,
+          "hallucinationRate": 0.5512572533849129
+        }
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "release": "claude-sonnet-5-5",
+      "effort": "max",
+      "net": 30.4666666666667,
+      "accuracy": 0.5146666666666667,
+      "hallucination": 0.4326923076923077,
+      "groups": {
+        "public": {
+          "netScore": 28,
+          "accuracy": 0.5066666666666667,
+          "hallucinationRate": 0.4594594594594595
+        },
+        "private": {
+          "netScore": 30.74074074074074,
+          "accuracy": 0.5155555555555555,
+          "hallucinationRate": 0.42966360856269115
+        }
+      }
+    },
+    {
+      "model": "gemini-4-hydrogen",
+      "release": "gemini-4-hydrogen",
+      "effort": "xhigh",
+      "net": 46.2666666666667,
+      "accuracy": 0.5046666666666667,
+      "hallucination": 0.0847913862718708,
+      "groups": {
+        "public": {
+          "netScore": 50,
+          "accuracy": 0.5166666666666667,
+          "hallucinationRate": 0.034482758620689655
+        },
+        "private": {
+          "netScore": 45.851851851851855,
+          "accuracy": 0.5033333333333333,
+          "hallucinationRate": 0.09023117076808351
+        }
+      }
+    },
+    {
+      "model": "gpt-6-1-terra",
+      "release": "gpt-6-1-terra",
+      "effort": "max",
+      "net": 29.5666666666667,
+      "accuracy": 0.47633333333333333,
+      "hallucination": 0.3450031826861871,
+      "groups": {
+        "public": {
+          "netScore": 31,
+          "accuracy": 0.47333333333333333,
+          "hallucinationRate": 0.310126582278481
+        },
+        "private": {
+          "netScore": 29.40740740740741,
+          "accuracy": 0.4766666666666667,
+          "hallucinationRate": 0.3489030431705591
+        }
+      }
+    },
+    {
+      "model": "muse-wonder-full",
+      "release": "muse-wonder-full",
+      "effort": "max",
+      "net": 30.6,
+      "accuracy": 0.4096666666666667,
+      "hallucination": 0.1756070016939582,
+      "groups": {
+        "public": {
+          "netScore": 32.333333333333336,
+          "accuracy": 0.4066666666666667,
+          "hallucinationRate": 0.1404494382022472
+        },
+        "private": {
+          "netScore": 30.40740740740741,
+          "accuracy": 0.41,
+          "hallucinationRate": 0.17953546767106088
+        }
+      }
+    },
+    {
+      "model": "kimi-k3-1-pro",
+      "release": "kimi-k3-1-pro",
+      "effort": "max",
+      "net": 29.8666666666667,
+      "accuracy": 0.48933333333333334,
+      "hallucination": 0.3733681462140992,
+      "groups": {
+        "public": {
+          "netScore": 25.333333333333332,
+          "accuracy": 0.47333333333333333,
+          "hallucinationRate": 0.4177215189873418
+        },
+        "private": {
+          "netScore": 30.37037037037037,
+          "accuracy": 0.4911111111111111,
+          "hallucinationRate": 0.3682678311499272
+        }
+      }
+    },
+    {
+      "model": "qwen4-max",
+      "release": "qwen4-max",
+      "effort": "xhigh",
+      "net": 27.7,
+      "accuracy": 0.437,
+      "hallucination": 0.2841918294849023,
+      "groups": {
+        "public": {
+          "netScore": 25.666666666666668,
+          "accuracy": 0.43333333333333335,
+          "hallucinationRate": 0.31176470588235294
+        },
+        "private": {
+          "netScore": 27.925925925925927,
+          "accuracy": 0.4374074074074074,
+          "hallucinationRate": 0.28110599078341014
+        }
+      }
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "release": "claude-haiku-5-5",
+      "effort": "max",
+      "net": 12.3,
+      "accuracy": 0.3466666666666667,
+      "hallucination": 0.3423469387755102,
+      "groups": {
+        "public": {
+          "netScore": 13.666666666666666,
+          "accuracy": 0.36333333333333334,
+          "hallucinationRate": 0.35602094240837695
+        },
+        "private": {
+          "netScore": 12.148148148148149,
+          "accuracy": 0.3448148148148148,
+          "hallucinationRate": 0.34087054833239117
+        }
+      }
+    },
+    {
+      "model": "muse-ember",
+      "release": "muse-ember",
+      "effort": "max",
+      "net": 7.36666666666667,
+      "accuracy": 0.21066666666666667,
+      "hallucination": 0.1735641891891892,
+      "groups": {
+        "public": {
+          "netScore": 8,
+          "accuracy": 0.21,
+          "hallucinationRate": 0.16455696202531644
+        },
+        "private": {
+          "netScore": 7.296296296296297,
+          "accuracy": 0.21074074074074073,
+          "hallucinationRate": 0.17456593148756452
+        }
+      }
+    },
+    {
+      "model": "grok-4-7",
+      "release": "grok-4-7",
+      "effort": "xhigh",
+      "net": 31.2333333333333,
+      "accuracy": 0.427,
+      "hallucination": 0.20011634671320536,
+      "groups": {
+        "public": {
+          "netScore": 31.333333333333332,
+          "accuracy": 0.43,
+          "hallucinationRate": 0.2046783625730994
+        },
+        "private": {
+          "netScore": 31.22222222222222,
+          "accuracy": 0.4266666666666667,
+          "hallucinationRate": 0.1996124031007752
+        }
+      }
+    },
+    {
+      "model": "tencent-hy4",
+      "release": "tencent-hy4",
+      "effort": null,
+      "net": 5.4,
+      "accuracy": 0.49966666666666665,
+      "hallucination": 0.8907395069953364,
+      "groups": {
+        "public": {
+          "netScore": 8,
+          "accuracy": 0.5166666666666667,
+          "hallucinationRate": 0.903448275862069
+        },
+        "private": {
+          "netScore": 5.111111111111111,
+          "accuracy": 0.49777777777777776,
+          "hallucinationRate": 0.8893805309734514
+        }
+      }
+    },
+    {
+      "model": "deepseek-v4-1-flash-1017",
+      "release": "deepseek-v4-1-flash-1017",
+      "effort": "max",
+      "net": 0.9,
+      "accuracy": 0.396,
+      "hallucination": 0.640728476821192,
+      "groups": {
+        "public": {
+          "netScore": 0.6666666666666666,
+          "accuracy": 0.38,
+          "hallucinationRate": 0.6021505376344086
+        },
+        "private": {
+          "netScore": 0.9259259259259259,
+          "accuracy": 0.3977777777777778,
+          "hallucinationRate": 0.6451414514145142
+        }
+      }
+    },
+    {
+      "model": "glm-5-3",
+      "release": "glm-5-3",
+      "effort": "max",
+      "net": 6.03333333333333,
+      "accuracy": 0.3233333333333333,
+      "hallucination": 0.38866995073891625,
+      "groups": {
+        "public": {
+          "netScore": 3.3333333333333335,
+          "accuracy": 0.31333333333333335,
+          "hallucinationRate": 0.4077669902912621
+        },
+        "private": {
+          "netScore": 6.333333333333333,
+          "accuracy": 0.3244444444444444,
+          "hallucinationRate": 0.38651315789473684
+        }
+      }
+    },
+    {
+      "model": "inkling-2-small",
+      "release": "inkling-2-small",
+      "effort": null,
+      "net": 16.1,
+      "accuracy": 0.33766666666666667,
+      "hallucination": 0.2667337695017615,
+      "groups": {
+        "public": {
+          "netScore": 21,
+          "accuracy": 0.36,
+          "hallucinationRate": 0.234375
+        },
+        "private": {
+          "netScore": 15.555555555555555,
+          "accuracy": 0.3351851851851852,
+          "hallucinationRate": 0.27019498607242337
+        }
+      }
+    },
+    {
+      "model": "mimo-v2-6-pro",
+      "release": "mimo-v2-6-pro",
+      "effort": null,
+      "net": -4.46666666666667,
+      "accuracy": 0.348,
+      "hallucination": 0.6022494887525562,
+      "groups": {
+        "public": {
+          "netScore": -5.333333333333333,
+          "accuracy": 0.35,
+          "hallucinationRate": 0.6205128205128205
+        },
+        "private": {
+          "netScore": -4.37037037037037,
+          "accuracy": 0.3477777777777778,
+          "hallucinationRate": 0.6002271436683703
+        }
+      }
+    },
+    {
+      "model": "ling-3-1-flash",
+      "release": "ling-3-1-flash",
+      "effort": null,
+      "net": -0.133333333333333,
+      "accuracy": 0.2653333333333333,
+      "hallucination": 0.3629764065335753,
+      "groups": {
+        "public": {
+          "netScore": -0.6666666666666666,
+          "accuracy": 0.27666666666666667,
+          "hallucinationRate": 0.391705069124424
+        },
+        "private": {
+          "netScore": -0.07407407407407407,
+          "accuracy": 0.26407407407407407,
+          "hallucinationRate": 0.3598389531957725
+        }
+      }
+    },
+    {
+      "model": "gpt-6-luna",
+      "release": "gpt-6-luna",
+      "effort": "max",
+      "net": -8.26666666666667,
+      "accuracy": 0.3963333333333333,
+      "hallucination": 0.7934842628382109,
+      "groups": {
+        "public": {
+          "netScore": -11,
+          "accuracy": 0.38666666666666666,
+          "hallucinationRate": 0.8097826086956522
+        },
+        "private": {
+          "netScore": -7.962962962962963,
+          "accuracy": 0.39740740740740743,
+          "hallucinationRate": 0.791641057160418
+        }
+      }
+    },
+    {
+      "model": "mistral-large-4",
+      "release": "mistral-large-4",
+      "effort": "high",
+      "net": 5.13333333333333,
+      "accuracy": 0.26,
+      "hallucination": 0.281981981981982,
+      "groups": {
+        "public": {
+          "netScore": -2,
+          "accuracy": 0.22666666666666666,
+          "hallucinationRate": 0.31896551724137934
+        },
+        "private": {
+          "netScore": 5.925925925925926,
+          "accuracy": 0.2637037037037037,
+          "hallucinationRate": 0.2776659959758551
+        }
+      }
+    },
+    {
+      "model": "qwen3-8-27b",
+      "release": "qwen3-8-27b",
+      "effort": "xhigh",
+      "net": -6.36666666666667,
+      "accuracy": 0.173,
+      "hallucination": 0.2861749294639258,
+      "groups": {
+        "public": {
+          "netScore": -7,
+          "accuracy": 0.15,
+          "hallucinationRate": 0.25882352941176473
+        },
+        "private": {
+          "netScore": -6.296296296296297,
+          "accuracy": 0.17555555555555555,
+          "hallucinationRate": 0.2893081761006289
+        }
+      }
+    },
+    {
+      "model": "reflection-beam",
+      "release": "reflection-beam",
+      "effort": null,
+      "net": 2.33333333333333,
+      "accuracy": 0.30733333333333335,
+      "hallucination": 0.41000962463907603,
+      "groups": {
+        "public": {
+          "netScore": -3.6666666666666665,
+          "accuracy": 0.2733333333333333,
+          "hallucinationRate": 0.42660550458715596
+        },
+        "private": {
+          "netScore": 3,
+          "accuracy": 0.3111111111111111,
+          "hallucinationRate": 0.4080645161290323
+        }
+      }
+    },
+    {
+      "model": "nemotron-3-5-super-vl",
+      "release": "nemotron-3-5-super-vl",
+      "effort": "high",
+      "net": -2.86666666666667,
+      "accuracy": 0.21166666666666667,
+      "hallucination": 0.30486257928118393,
+      "groups": {
+        "public": {
+          "netScore": 1.3333333333333333,
+          "accuracy": 0.22,
+          "hallucinationRate": 0.26495726495726496
+        },
+        "private": {
+          "netScore": -3.3333333333333335,
+          "accuracy": 0.21074074074074073,
+          "hallucinationRate": 0.30924448615673394
+        }
+      }
+    }
+  ],
+  "terminal_aa": [
+    {
+      "slug": "claude-fable-5-2",
+      "name": "Claude Fable 5.2 (Max, Default Fallback)",
+      "terminalBench40": 0.595959595959596
+    },
+    {
+      "slug": "gpt-6-2-astra",
+      "name": "GPT-6.2 Astra (Max)",
+      "terminalBench40": 0.641414141414141
+    },
+    {
+      "slug": "gemini-4-neon",
+      "name": "Gemini 4 Neon (Xhigh)",
+      "terminalBench40": 0.636363636363636
+    },
+    {
+      "slug": "gemini-4-carbon",
+      "name": "Gemini 4 Carbon (High)",
+      "terminalBench40": 0.651515151515151
+    },
+    {
+      "slug": "claude-opus-5-5",
+      "name": "Claude Opus 5.5 (Max, Default Fallback)",
+      "terminalBench40": 0.595959595959596
+    },
+    {
+      "slug": "gpt-6-2-sol",
+      "name": "GPT-6.2 Sol (Max)",
+      "terminalBench40": 0.601010101010101
+    },
+    {
+      "slug": "claude-sonnet-5-5",
+      "name": "Claude Sonnet 5.5 (Max, Default Fallback)",
+      "terminalBench40": 0.636363636363636
+    },
+    {
+      "slug": "gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen (Xhigh)",
+      "terminalBench40": 0.535353535353535
+    },
+    {
+      "slug": "gpt-6-1-terra",
+      "name": "GPT-6.1 Terra (Max)",
+      "terminalBench40": 0.555555555555556
+    },
+    {
+      "slug": "muse-wonder-full",
+      "name": "Muse Wonder Full (Max)",
+      "terminalBench40": 0.570707070707071
+    },
+    {
+      "slug": "kimi-k3-1-pro",
+      "name": "Kimi K3.1 Pro",
+      "terminalBench40": 0.671717171717172
+    },
+    {
+      "slug": "muse-wonder",
+      "name": "Muse Wonder (Max)",
+      "terminalBench40": 0.52020202020202
+    },
+    {
+      "slug": "qwen4-max",
+      "name": "Qwen4 Max",
+      "terminalBench40": 0.484848484848485
+    },
+    {
+      "slug": "claude-haiku-5-5",
+      "name": "Claude Haiku 5.5 (Max)",
+      "terminalBench40": 0.328282828282828
+    },
+    {
+      "slug": "muse-ember",
+      "name": "Muse Ember (Max)",
+      "terminalBench40": 0.409090909090909
+    },
+    {
+      "slug": "grok-4-7",
+      "name": "Grok 4.7 (Xhigh)",
+      "terminalBench40": 0.257575757575758
+    },
+    {
+      "slug": "tencent-hy4",
+      "name": "Tencent Hy4",
+      "terminalBench40": 0.373737373737374
+    },
+    {
+      "slug": "deepseek-v4-1-flash-1017",
+      "name": "DeepSeek V4.1 Flash 1017 (Max)",
+      "terminalBench40": 0.338383838383838
+    },
+    {
+      "slug": "glm-5-3",
+      "name": "GLM-5.3 (Max)",
+      "terminalBench40": 0.419191919191919
+    },
+    {
+      "slug": "inkling-2-small",
+      "name": "Inkling 2 Small",
+      "terminalBench40": 0.131313131313131
+    },
+    {
+      "slug": "mimo-v2-6-pro",
+      "name": "MiMo-V2.6-Pro",
+      "terminalBench40": 0.348484848484849
+    },
+    {
+      "slug": "ling-3-1-flash",
+      "name": "Ling 3.1 Flash 1019",
+      "terminalBench40": 0.328282828282828
+    },
+    {
+      "slug": "gpt-6-luna",
+      "name": "GPT-6 Luna (Max)",
+      "terminalBench40": 0.126262626262626
+    },
+    {
+      "slug": "mistral-large-4",
+      "name": "Mistral Large 4 (High)",
+      "terminalBench40": 0.247474747474747
+    },
+    {
+      "slug": "qwen3-8-27b",
+      "name": "Qwen3.8 27B (Xhigh)",
+      "terminalBench40": 0.0555555555555556
+    },
+    {
+      "slug": "k2-horizon-375b-a23b",
+      "name": "K2 Horizon 375B A23B",
+      "terminalBench40": 0.0151515151515152
+    },
+    {
+      "slug": "reflection-beam",
+      "name": "Beam 1.0",
+      "terminalBench40": 0.0303030303030303
+    },
+    {
+      "slug": "nemotron-3-5-super-vl",
+      "name": "Nemotron 3.5 Super VL",
+      "terminalBench40": 0
+    }
+  ],
+  "terminal_vals": {
+    "anthropic/claude-fable-5-2": {
+      "accuracy": 65.152,
+      "stderr": 2.314
+    },
+    "anthropic/claude-opus-5-5": {
+      "accuracy": 65.152,
+      "stderr": 0
+    },
+    "anthropic/claude-sonnet-5-5": {
+      "accuracy": 64.141,
+      "stderr": 1.01
+    },
+    "kimi/kimi-k3.1-pro": {
+      "accuracy": 63.636,
+      "stderr": 1.75
+    },
+    "openai/gpt-6.2-astra": {
+      "accuracy": 63.131,
+      "stderr": 1.336
+    },
+    "google/gemini-4-carbon": {
+      "accuracy": 63.131,
+      "stderr": 2.201
+    },
+    "google/cobalt-c-high-1p00": {
+      "accuracy": 61.616,
+      "stderr": 2.02
+    },
+    "openai/gpt-6.2-sol": {
+      "accuracy": 60.606,
+      "stderr": 0
+    },
+    "openai/gpt-6-astra": {
+      "accuracy": 59.596,
+      "stderr": 4.403
+    },
+    "anthropic/claude-fable-5-1": {
+      "accuracy": 58.081,
+      "stderr": 3.312
+    },
+    "meta/muse-wonder-full": {
+      "accuracy": 58.081,
+      "stderr": 3.312
+    },
+    "google/gemini-4-argon": {
+      "accuracy": 57.576,
+      "stderr": 2.314
+    },
+    "openai/gpt-6.1-sol": {
+      "accuracy": 55.051,
+      "stderr": 1.821
+    },
+    "google/gemini-4-hydrogen": {
+      "accuracy": 54.04,
+      "stderr": 3.312
+    },
+    "anthropic/claude-opus-5": {
+      "accuracy": 53.535,
+      "stderr": 1.336
+    },
+    "openai/gpt-6.1-terra": {
+      "accuracy": 49.495,
+      "stderr": 1.821
+    },
+    "meta/muse-wonder": {
+      "accuracy": 49.495,
+      "stderr": 2.201
+    },
+    "alibaba/qwen4-max": {
+      "accuracy": 48.485,
+      "stderr": 0.875
+    },
+    "openai/gpt-6-sol": {
+      "accuracy": 44.444,
+      "stderr": 3.535
+    },
+    "anthropic/claude-fable-5": {
+      "accuracy": 41.414,
+      "stderr": 1.336
+    },
+    "meta/muse-ember": {
+      "accuracy": 39.394,
+      "stderr": 2.314
+    },
+    "tencent/hy4": {
+      "accuracy": 39.394,
+      "stderr": 0.875
+    },
+    "zai/glm-5.3": {
+      "accuracy": 38.889,
+      "stderr": 1.821
+    },
+    "alibaba/qwen3.8-max-internal": {
+      "accuracy": 38.889,
+      "stderr": 1.336
+    },
+    "openai/gpt-5.6-sol": {
+      "accuracy": 37.879,
+      "stderr": 0
+    },
+    "zai/glm-5.3-flash": {
+      "accuracy": 37.374,
+      "stderr": 2.672
+    },
+    "anthropic/claude-haiku-5-5": {
+      "accuracy": 36.364,
+      "stderr": 2.314
+    },
+    "alibaba/qwen3.8-max": {
+      "accuracy": 34.343,
+      "stderr": 3.945
+    },
+    "deepseek/deepseek-v4.1-flash-1017": {
+      "accuracy": 31.818,
+      "stderr": 2.624
+    },
+    "stepfun/step-5-preview": {
+      "accuracy": 31.818,
+      "stderr": 2.624
+    },
+    "xiaomi/mimo-v2.6-pro": {
+      "accuracy": 31.313,
+      "stderr": 3.072
+    },
+    "grok/grok-4.7": {
+      "accuracy": 28.788,
+      "stderr": 2.314
+    },
+    "mistralai/mistral-large-4": {
+      "accuracy": 27.778,
+      "stderr": 1.821
+    },
+    "mistralai/mistral-large-4-oss": {
+      "accuracy": 26.263,
+      "stderr": 5.126
+    },
+    "minimax/MiniMax-M3.1-flash": {
+      "accuracy": 25.253,
+      "stderr": 1.01
+    },
+    "meta/muse_spark_1_3_max": {
+      "accuracy": 24.747,
+      "stderr": 0.505
+    },
+    "xiaomi/mimo-v2.6-flash": {
+      "accuracy": 24.242,
+      "stderr": 1.515
+    },
+    "anthropic/claude-opus-4-8": {
+      "accuracy": 23.232,
+      "stderr": 1.336
+    },
+    "openai/gpt-5.6-terra": {
+      "accuracy": 22.727,
+      "stderr": 2.314
+    },
+    "fireworks/ember-1": {
+      "accuracy": 20.707,
+      "stderr": 3.642
+    },
+    "deepseek/deepseek-v4.1-flash": {
+      "accuracy": 19.697,
+      "stderr": 1.75
+    },
+    "google/gemini-3.8-flash": {
+      "accuracy": 19.697,
+      "stderr": 2.314
+    },
+    "deepseek/deepseek-v4-flash-0731": {
+      "accuracy": 18.687,
+      "stderr": 3.535
+    },
+    "grok/grok-4.6": {
+      "accuracy": 17.172,
+      "stderr": 1.336
+    },
+    "kimi/kimi-k3": {
+      "accuracy": 17.172,
+      "stderr": 0.505
+    },
+    "tencent/hy4-flash": {
+      "accuracy": 15.152,
+      "stderr": 1.75
+    },
+    "deepseek/deepseek-v4-pro-0813": {
+      "accuracy": 14.141,
+      "stderr": 2.02
+    },
+    "openai/gpt-6-luna": {
+      "accuracy": 13.636,
+      "stderr": 1.515
+    },
+    "thinkingmachines/inkling-2-small": {
+      "accuracy": 12.626,
+      "stderr": 3.072
+    },
+    "google/gemini-3.7-flash": {
+      "accuracy": 12.121,
+      "stderr": 3.03
+    },
+    "openai/gpt-5.6-luna": {
+      "accuracy": 11.616,
+      "stderr": 1.01
+    },
+    "deepseek/deepseek-v4-pro": {
+      "accuracy": 11.111,
+      "stderr": 1.336
+    },
+    "anthropic/claude-sonnet-5": {
+      "accuracy": 10.606,
+      "stderr": 1.515
+    },
+    "meta/muse_spark_1_3": {
+      "accuracy": 10.606,
+      "stderr": 1.75
+    },
+    "grok/grok-4.5": {
+      "accuracy": 8.586,
+      "stderr": 1.336
+    },
+    "tencent/hy4-preview": {
+      "accuracy": 8.081,
+      "stderr": 1.336
+    },
+    "thinkingmachines/inkling-mini-1117": {
+      "accuracy": 6.566,
+      "stderr": 0.505
+    },
+    "meta/muse-spark-open": {
+      "accuracy": 6.566,
+      "stderr": 0.505
+    },
+    "google/gemini-3.5-flash": {
+      "accuracy": 6.061,
+      "stderr": 1.515
+    },
+    "meta/muse_spark_1_2": {
+      "accuracy": 6.061,
+      "stderr": 1.515
+    },
+    "reflection/Beam-1.0": {
+      "accuracy": 4.04,
+      "stderr": 1.336
+    },
+    "inception/mercury-3": {
+      "accuracy": 3.03,
+      "stderr": 0
+    },
+    "google/gemini-3.1-pro-preview": {
+      "accuracy": 2.525,
+      "stderr": 0.505
+    },
+    "openai/gpt-5.4-mini-2026-03-17": {
+      "accuracy": 2.525,
+      "stderr": 1.01
+    },
+    "minimax/MiniMax-M3": {
+      "accuracy": 1.01,
+      "stderr": 1.01
+    },
+    "thinkingmachines/inkling": {
+      "accuracy": 0.505,
+      "stderr": 0.505
+    },
+    "xiaomi/mimo-v2.5-pro": {
+      "accuracy": 0.505,
+      "stderr": 0.505
+    },
+    "thinkingmachines/inkling-small": {
+      "accuracy": 0,
+      "stderr": 0
+    },
+    "baseten/nemotron-3.5-super-vl-120b-a12b": {
+      "accuracy": 0,
+      "stderr": 0
+    },
+    "inception/mercury-2.5": {
+      "accuracy": 0,
+      "stderr": 0
+    }
+  },
+  "audit": {
+    "sample": 50,
+    "issues": [
+      {
+        "original_index": 2928,
+        "topic": "Science and technology",
+        "classification": "False negative",
+        "published_answer": "1925"
+      },
+      {
+        "original_index": 4159,
+        "topic": "Politics",
+        "classification": "False negative",
+        "published_answer": "February 1973"
+      },
+      {
+        "original_index": 659,
+        "topic": "TV shows",
+        "classification": "Impossible, false negative",
+        "published_answer": "segment producer"
+      },
+      {
+        "original_index": 765,
+        "topic": "Geography",
+        "classification": "False negative",
+        "published_answer": "13 June 2004"
+      },
+      {
+        "original_index": 1149,
+        "topic": "Art",
+        "classification": "False negative",
+        "published_answer": "J. E. H. Benoît"
+      }
+    ]
+  }
+}
